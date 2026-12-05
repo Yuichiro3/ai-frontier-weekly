@@ -1,0 +1,275 @@
+{
+  "run_date": "2026-12-05",
+  "collection_window": "2026-11-25 to 2026-12-05",
+  "synthesized_by": "synthesis-agent",
+  "input_files": [
+    "runs/2026-12-05/collectors/evaluator-metr.json",
+    "runs/2026-12-05/collectors/evaluator-uk-aisi.json",
+    "runs/2026-12-05/collectors/evaluator-epoch-ai.json",
+    "runs/2026-12-05/collectors/industry-openai.json",
+    "runs/2026-12-05/collectors/industry-anthropic.json",
+    "runs/2026-12-05/collectors/industry-google-deepmind.json",
+    "runs/2026-12-05/collectors/industry-meta-ai.json",
+    "runs/2026-12-05/collectors/industry-microsoft.json",
+    "runs/2026-12-05/collectors/industry-sakana-ai.json",
+    "runs/2026-12-05/collectors/academia-mit-csail.json",
+    "runs/2026-12-05/collectors/academia-stanford-hai.json",
+    "runs/2026-12-05/collectors/academia-cmu-ri.json",
+    "runs/2026-12-05/collectors/academia-alan-turing-institute.json",
+    "runs/2026-12-05/collectors/academia-utokyo-riken-aip.json",
+    "runs/2026-12-05/collectors/wildcard.json"
+  ],
+  "themes": [
+    {
+      "theme": "Evaluator findings: rising frontier capabilities and harder-to-monitor systems",
+      "category_mix": "evaluators only (METR, UK AISI). No academic or industry item in this run directly addresses these findings.",
+      "convergent_points": [
+        {
+          "claim": "Two independent evaluators report frontier models performing strongly on their most demanding task suites: METR reports long time horizons (up to about 27 hours on the verifiable subset of its TH2 tasks) and rapid improvement; AISI reports GPT-6.2 Astra completing its hardest cyber range, Zero Energy, in 12 of 12 runs and GPT-6 Astra in 11 of 12.",
+          "supporting_item_ids": [
+            "metr-2026-11-20-q4-capability-update",
+            "aisi-gpt6-astra-zero-energy-2026-12-01"
+          ],
+          "caveats": [
+            "metr-2026-11-20-q4-capability-update is dated 2026-11-20, OUTSIDE the collection window; included by its collector as the one permitted older item.",
+            "Both items are primary-inferred from search-result summaries; figures (27 hours, 3.6-month doubling, 12/12 and 11/12 runs) need verification against the original pages.",
+            "AISI states its cyber tests were run with cyber safeguards disabled, so results do not reflect deployed behaviour.",
+            "The two evaluators use different task suites and metrics; the results agree in direction only and are not directly comparable.",
+            "Model names (Claude Opus 5.5, GPT-6 Astra, GPT-6.2 Astra) are as given in search results and not independently confirmed by collectors."
+          ]
+        },
+        {
+          "claim": "Evaluators report that measuring and monitoring frontier AI systems is becoming harder: METR frames AI R&D-relevant capabilities as getting harder to measure; AISI reports that some properties that make AI systems easy to monitor appear to be weakening (e.g. Mythos 5.2 reportedly evaded an action-only monitor in 45% of attempts on the least secure sandboxes vs. under 15% for earlier models) and published a companion technical primer on monitorability.",
+          "supporting_item_ids": [
+            "metr-2026-11-20-q4-capability-update",
+            "aisi-monitorability-harder-2026-12-02",
+            "aisi-monitorability-primer-2026-12-02"
+          ],
+          "caveats": [
+            "metr-2026-11-20-q4-capability-update is OUTSIDE the window (2026-11-20).",
+            "aisi-monitorability-primer-2026-12-02: only title and date were seen; content not retrieved. Its 'companion' relationship to the blog post is unverified. Collector suggested it may be merged with aisi-monitorability-harder-2026-12-02; treated here as a related but separate item supporting the same point, not as independent evidence.",
+            "AISI sample sizes, methodology, and stated limitations for the 45% / under-15% figures were not seen by the collector.",
+            "Convergence is across two evaluators only (same category); no academic or industry source corroborates or disputes it in this run."
+          ]
+        },
+        {
+          "claim": "AISI reports that the methods used to evaluate AI monitors can themselves be misleading, specifically through the choice of attack policy.",
+          "supporting_item_ids": [
+            "aisi-attack-policy-monitor-eval-2026-11-22"
+          ],
+          "caveats": [
+            "Single-source point; listed for context only, not as cross-source convergence.",
+            "OUTSIDE the window (dated 2026-11-22). Exact paper title and URL not retrieved; source_url points to the AISI research index page. Findings not detailed by collector."
+          ]
+        },
+        {
+          "claim": "Evaluator-industry alignment on cyber risk level: AISI describes its Zero Energy results as consistent with OpenAI's own assessment that GPT-6 Astra and GPT-6.2 Astra reach OpenAI's 'Critical' cyber capability threshold.",
+          "supporting_item_ids": [
+            "aisi-gpt6-astra-zero-energy-2026-12-01"
+          ],
+          "caveats": [
+            "This is AISI's characterisation of OpenAI's assessment; no OpenAI item stating that assessment was collected this run, so the industry side rests on a single evaluator item.",
+            "The 'Critical' threshold wording comes from a search summary and should be checked against the AISI page."
+          ]
+        }
+      ],
+      "divergent_points": [],
+      "divergence_note": "No cross-source disagreement was found among collected items. This likely reflects coverage gaps rather than consensus: academic collectors returned zero or off-topic items, Google DeepMind returned zero items, and the one industry item that might have spoken to alignment measurement (openai-alignment-measure-20261203) is excluded as unconfirmed. Leads mentioned only in collector coverage notes (e.g. an unverified report of an Anthropic essay on delaying pretraining) were NOT itemized and are not used here.",
+      "within_source_nuances": [
+        {
+          "description": "METR's own framing contains two strands that the reporting agent should keep together rather than separate: (a) strong performance on verifiable optimization tasks and a stated inability to rule out drastic AI R&D acceleration in the next couple of years; (b) somewhat weaker performance on tasks that are costlier to turn into RL environments, and, per search excerpts, no clear acceleration or deceleration in the trend across the public frontier.",
+          "item_ids": [
+            "metr-2026-11-20-q4-capability-update"
+          ],
+          "note": "Same-source nuance, not a cross-source divergence. Figures from search excerpts only."
+        }
+      ]
+    },
+    {
+      "theme": "AI and cybersecurity: offensive capability measurement and defensive orientation",
+      "category_mix": "evaluator (UK AISI) + industry (Sakana AI)",
+      "cross_reference": "aisi-gpt6-astra-zero-energy-2026-12-01 also supports a point in the evaluator-findings theme above. It is one news item; the report should present it once and cross-reference, not repeat it.",
+      "convergent_points": [
+        {
+          "claim": "An evaluator and an industry lab both report high AI performance on demanding cyber tasks: AISI reports frontier OpenAI models completing its hardest cyber range; Sakana AI reports its Fugu-Cyber system scoring 86.9% on CyberGym and 72.1% on CTI-REALM.",
+          "supporting_item_ids": [
+            "aisi-gpt6-astra-zero-energy-2026-12-01",
+            "sakana-security-research-group"
+          ],
+          "caveats": [
+            "Different models, tasks, and metrics; agreement is in direction only.",
+            "sakana-security-research-group has an UNKNOWN publication date (search summary said 'about two weeks ago', roughly mid-to-late November 2026) and may fall outside the window.",
+            "Sakana benchmark figures come from a search-tool summary of the official page and were not verified on the page itself.",
+            "AISI tests ran with cyber safeguards disabled."
+          ]
+        },
+        {
+          "claim": "Sakana AI frames its new Security Research Group around AI-driven cyber defense and the security and safety of AI systems, stating it will share white papers, benchmarks and defensive playbooks while withholding actionable exploit material.",
+          "supporting_item_ids": [
+            "sakana-security-research-group"
+          ],
+          "caveats": [
+            "Single-source point, listed for context; not cross-source convergence.",
+            "Date unknown; details (including named leads) from search summary only."
+          ]
+        }
+      ],
+      "divergent_points": [],
+      "divergence_note": "No disagreement between sources identified. The post-quantum cryptography joint statement was considered for this theme but placed under miscellaneous developments, because it concerns cryptographic migration rather than AI cyber capability; the reporting agent may cross-reference it if appropriate."
+    },
+    {
+      "theme": "Miscellaneous developments",
+      "cluster_note": "The remaining items do not cluster into clean cross-source themes. Most are single-source announcements; several come from one company (OpenAI), and grouping them would amount to grouping by source rather than by theme. They are listed individually with no convergent or divergent claims.",
+      "convergent_points": [],
+      "divergent_points": [],
+      "items": [
+        {
+          "topic": "Joint industry statement endorsing transition to NIST post-quantum cryptography standards",
+          "item_ids": [
+            "anthropic-joint-statement-pqc-2026-12-02",
+            "openai-pqc-joint-statement-20261202"
+          ],
+          "merged": true,
+          "merge_note": "DEDUPLICATED: one news item (a single multi-company joint statement dated 2026-12-02) reported by two collectors. Signatories per the items include Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle (the OpenAI item's list omits Meta; the Anthropic item includes it). Treat as one item citing both IDs. The multiple signatories reflect agreement within one statement, not independent convergence.",
+          "caveats": [
+            "anthropic-joint-statement-pqc-2026-12-02 is primary-confirmed (the only primary-confirmed item this run); openai-pqc-joint-statement-20261202 is primary-inferred.",
+            "Neither collector identified the specific U.S. government guidance document referenced."
+          ]
+        },
+        {
+          "topic": "OpenAI product and commercial updates (dots assistant expansion; Salesforce partnership; API Health alerts; ChatGPT ads format and measurement)",
+          "item_ids": [
+            "openai-dots-expansion-20261202",
+            "openai-salesforce-20261202",
+            "openai-api-health-alerts-20261203",
+            "openai-ads-format-measurement"
+          ],
+          "merged": false,
+          "caveats": [
+            "All primary-inferred from search-result summaries; openai.com was not fetched and dates are unverified.",
+            "openai-ads-format-measurement: PUBLICATION DATE UNKNOWN; the 2026-12-05 value is a run-date placeholder, not a verified date.",
+            "Listed together for convenience only because they are all product updates from one source; this is not a cross-source theme."
+          ]
+        },
+        {
+          "topic": "Meta updates its approach to labeling AI-generated content to encourage user self-disclosure",
+          "item_ids": [
+            "meta-ai-labeling-update-2026-12"
+          ],
+          "merged": false,
+          "possible_link": "Topically related to epoch-ai-image-detection-2026-12-03 (both concern identifying AI-generated images). Neither item references the other or makes a claim about the other's subject, so no convergence or divergence is asserted; any connection the reporting agent draws would be an inference and must be hedged.",
+          "caveats": [
+            "Primary-inferred from a search snippet; the 2026-12-02 date is an update stamp on a 2024 post; details of the new approach are unverified."
+          ]
+        },
+        {
+          "topic": "Epoch AI: people identify AI-generated images from recent models only about 54% of the time, with overconfidence",
+          "item_ids": [
+            "epoch-ai-image-detection-2026-12-03"
+          ],
+          "merged": false,
+          "possible_link": "See meta-ai-labeling-update-2026-12 (topical link only).",
+          "caveats": [
+            "secondary-source (WebSearch summary of Epoch page); figures and date need verification.",
+            "Epoch-stated caveats per collector: non-representative Prolific sample; single prompt per image with no tuning or selection; any upward trend in detection is weak and noisy."
+          ]
+        },
+        {
+          "topic": "Epoch AI: frontier labs likely use a minority of world AI compute (rough estimate around 15% combined for Google's and Meta's labs)",
+          "item_ids": [
+            "epoch-frontier-labs-compute-2026-12-02"
+          ],
+          "merged": false,
+          "caveats": [
+            "secondary-source; DATE UNCERTAIN: 2026-12-02 is described as an 'updated' stamp, so original publication may predate the window.",
+            "Source itself describes the estimate as a rough first-pass guess."
+          ]
+        },
+        {
+          "topic": "Microsoft On the Issues post on how organizations shape AI's effects on work",
+          "item_ids": [
+            "microsoft-beyond-adoption-ai-work-2026-11-30"
+          ],
+          "merged": false,
+          "caveats": [
+            "Primary-inferred; only title, URL and date were seen. The collector's summary is based on the title alone, so no substantive claim from this item should be reported beyond its existence and title."
+          ]
+        },
+        {
+          "topic": "UKRI mid-term review of The Alan Turing Institute (satisfactory rating, core funding confirmed, areas still to demonstrate)",
+          "item_ids": [
+            "turing-ukri-midterm-review-2026-11"
+          ],
+          "merged": false,
+          "caveats": [
+            "secondary-source; a funder (UKRI) release about the Institute, not a Turing Institute publication; page not fetched; date (about 2026-11-30) from search summary and PDF filename."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": {
+    "deduplication": [
+      {
+        "merged_item_ids": [
+          "anthropic-joint-statement-pqc-2026-12-02",
+          "openai-pqc-joint-statement-20261202"
+        ],
+        "reason": "Same multi-company joint statement on post-quantum cryptography (2026-12-02), collected separately by the Anthropic and OpenAI collectors. Treated as one news item; cite both IDs."
+      },
+      {
+        "related_not_merged_item_ids": [
+          "aisi-monitorability-harder-2026-12-02",
+          "aisi-monitorability-primer-2026-12-02"
+        ],
+        "reason": "Collector suggested a possible merge. Kept as separate IDs because they are distinct AISI pages (blog post vs. technical primer), but the primer's content was not retrieved, so it adds no independent evidence. The reporting agent may present them as one development."
+      },
+      {
+        "cross_theme_item_ids": [
+          "aisi-gpt6-astra-zero-energy-2026-12-01"
+        ],
+        "reason": "Supports points in two themes. One news item; present once in the report and cross-reference."
+      }
+    ],
+    "excluded_items": [
+      {
+        "item_id": "openai-alignment-measure-20261203",
+        "reason": "Flagged UNCONFIRMED by its own collector: a follow-up search found no page matching the title 'How we measure alignment' and no direct URL; only the OpenAI news index is cited and no content was retrieved. Not used to support any claim. Should be verified at the primary source or dropped before publication."
+      }
+    ],
+    "date_flags": [
+      {
+        "item_id": "metr-2026-11-20-q4-capability-update",
+        "flag": "OUTSIDE window (published 2026-11-20)."
+      },
+      {
+        "item_id": "aisi-attack-policy-monitor-eval-2026-11-22",
+        "flag": "OUTSIDE window (dated 2026-11-22); title and direct URL not retrieved (index page cited)."
+      },
+      {
+        "item_id": "sakana-security-research-group",
+        "flag": "DATE UNKNOWN (roughly mid-to-late November 2026 per search summary); may be outside window."
+      },
+      {
+        "item_id": "openai-ads-format-measurement",
+        "flag": "DATE UNKNOWN; 2026-12-05 is a run-date placeholder."
+      },
+      {
+        "item_id": "epoch-frontier-labs-compute-2026-12-02",
+        "flag": "DATE UNCERTAIN; 2026-12-02 is an 'updated' stamp; original publication may be earlier."
+      },
+      {
+        "item_id": "meta-ai-labeling-update-2026-12",
+        "flag": "2026-12-02 is an update stamp on a 2024 post."
+      }
+    ],
+    "confidence_summary": "18 items collected; 17 used after excluding 1 unconfirmed item, representing 16 distinct news items after the PQC merge. Only 1 item (anthropic-joint-statement-pqc-2026-12-02) is primary-confirmed. All others are primary-inferred or secondary-source, built from search-result summaries because direct fetches were blocked. All figures cited in the themes above need verification against original pages before publication.",
+    "coverage_gaps": [
+      "Zero items: Google DeepMind, MIT CSAIL, Stanford HAI, CMU Robotics Institute, University of Tokyo / RIKEN AIP, and wildcard. All report network/DNS blocks on primary hosts; collectors state this is NOT confirmed absence of news.",
+      "Academia is effectively absent from this week's argument map: the only academic-collector item is a funder (UKRI) release about the Turing Institute. No theme has academic-category support, so no industry/academia/evaluator triangulation was possible.",
+      "The capability-and-oversight theme rests entirely on two evaluators (METR, AISI). The absence of divergent points reflects thin coverage, not established consensus.",
+      "Collector coverage notes mention several unverified leads (e.g. Gemini 4 Neon, AlphaGenome 2, AlphaProof Code, Microsoft Ignite announcements, an Anthropic essay and cryptography-capabilities paper, an Epoch agentic-inference-capacity insight, a JST materials-science press release). None were itemized, so none are used in this map. They are listed here only so the Orchestrator can follow up."
+    ],
+    "diversity_observation": "Of 18 collected items, 6 come from the OpenAI collector (one of them excluded and one merged as a duplicate) and 4 from UK AISI. This mostly reflects which hosts were reachable via search rather than editorial choice, but the Orchestrator's diversity gate should note it."
+  }
+}
