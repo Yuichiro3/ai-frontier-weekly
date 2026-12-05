@@ -1,0 +1,20 @@
+{
+  "collector": "academia-collector",
+  "target": "The Alan Turing Institute",
+  "run_date": "2026-12-05",
+  "items": [
+    {
+      "id": "turing-ukri-midterm-review-2026-11",
+      "title": "UKRI mid-term review finds Alan Turing Institute making positive progress",
+      "summary_en": "According to search-result snippets of UKRI's announcement, the funder's mid-term review rated the Institute satisfactory across its criteria and confirmed £52.5 million in core funding. The panel reportedly described the trajectory as encouraging and welcomed the clear strategy. It said the Institute still needs to demonstrate impact and value for money, finish a future staffing model, and strengthen organisational resilience.",
+      "source_url": "https://www.ukri.org/news/review-finds-alan-turing-institute-is-making-positive-progress/",
+      "source_name": "UKRI (funder news release, about the Turing Institute)",
+      "published_date": "2026-11-30",
+      "category": "policy",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "Not a Turing Institute publication; it is a funder (UKRI) release. Page could not be fetched (www.ukri.org not in the session's allowed network domains), so the date and details come from a WebSearch summary only. The PDF filename (EPSRC-301126-AlanTuringInstitute-MidTermReview.pdf) is consistent with 30 Nov 2026 but was not opened. Verify before use. Related links seen in search: https://www.ukri.org/publications/alan-turing-institute-mid-term-review-final-report/ and https://www.research-live.com/article/news/very-encouraging-trajectory-at-the-alan-turing-institute-finds-review/id/5155296"
+    }
+  ],
+  "coverage_note": "The Turing Institute site (www.turing.ac.uk/news) could not be fetched because it is outside the session's allowed network domains, so no first-party press releases, faculty posts or preprints were checked for 2026-11-25 to 2026-12-05. A WebSearch found no items dated in December 2026. The only in-window item is the UKRI mid-term review (about 2026-11-30), reported as a secondary source. Other 2026 items in the search results (the July CEO departure, the January acting-CEO appointment, the defence-work shift, and a September frontier-AI risk argument) are outside the window and were not included, per the instruction not to backfill. To collect from the primary source, turing.ac.uk and ukri.org need to be allowed in the session's network settings."
+}
