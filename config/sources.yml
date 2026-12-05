@@ -91,3 +91,21 @@ rotation_history:
       ~2026-08-15 to 2026-08-29 window), which should be re-checked once
       access constraints are resolved rather than assumed to mean no new
       evaluator output existed.
+  - run_date: "2026-12-05"
+    iso_week: "2026-W49"
+    note: >
+      No runs were produced between 2026-08-29 and this run (about 14 weeks);
+      the gap was deliberately not backfilled. The collection window was
+      2026-11-25 to 2026-12-05. Network egress was blocked for the third
+      run in a row: every target domain except anthropic.com returned DNS
+      ENOTFOUND, so 17 of 18 items are search-snippet reconstructions
+      (primary-inferred / secondary-source). Six targets returned zero items
+      for access reasons, not confirmed absence: Google DeepMind, MIT CSAIL,
+      Stanford HAI, CMU RI, UTokyo/RIKEN AIP and wildcard. UTokyo/RIKEN has
+      now returned zero items in all three tracked runs. The academic tier
+      produced only one item, a UKRI funder release about Turing. Diversity
+      flag: OpenAI is again the largest single source (5 of 17 cited items,
+      about 29%) and the most-cited domain for the third run running. AISI
+      was the next largest (4 items). Evaluator coverage improved compared
+      with earlier runs: AISI and Epoch had in-window items. METR's newest
+      post (2026-11-20) was just before the window.
