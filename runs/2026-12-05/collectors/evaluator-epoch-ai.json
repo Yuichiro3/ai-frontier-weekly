@@ -1,0 +1,32 @@
+{
+  "collector": "evaluator-institute-collector",
+  "target": "Epoch AI",
+  "run_date": "2026-12-05",
+  "items": [
+    {
+      "id": "epoch-ai-image-detection-2026-12-03",
+      "title": "People spot AI-generated images from recent models only 54% of the time",
+      "summary_en": "An Epoch data insight (authors Luke Emberson and Amreeta Das) reports that 761 US adults identified images from nine image models released since 2025 as AI-generated 54% of the time, barely above the 50% chance level. Detection was higher for older models such as Midjourney v1 and v5 (about 70-72%). Participants were overconfident: average stated confidence was about 80% versus roughly 55% accuracy.",
+      "source_url": "https://epoch.ai/data-insights/ai-image-detection-accuracy",
+      "source_name": "Epoch AI Data Insights",
+      "published_date": "2026-12-03",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "Direct fetch of epoch.ai failed (domain not allowed in session network). Details come from a WebSearch summary of the Epoch page, not from reading the page itself, so figures and date should be verified by the reviewer. Caveats stated by Epoch per that summary: Prolific sample is not representative of US adults; each AI image came from a single text description with no prompt tuning or output selection; the upward trend in detection since 2025 is at most weak and noisy and may not generalise across images or study setups."
+    },
+    {
+      "id": "epoch-frontier-labs-compute-2026-12-02",
+      "title": "Frontier labs don't use most AI compute (yet)",
+      "summary_en": "A Gradient Updates piece estimates that Google and Meta together own roughly one-third of the world's AI compute. As a rough first-pass guess, it suggests each lab may use about half of its parent company's compute, giving a combined share of around 15% of world compute.",
+      "source_url": "https://epoch.ai/gradient-updates/frontier-labs-dont-use-most-ai-compute",
+      "source_name": "Epoch AI Gradient Updates",
+      "published_date": "2026-12-02",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "Direct fetch blocked; based on WebSearch summary only. The 2026-12-02 date was described as an 'updated' stamp, so the original publication date is uncertain and may be earlier than the collection window. The estimates are described as a first-pass guess, which is a hedge from the source. Verify before use."
+    }
+  ],
+  "coverage_note": "Epoch's site (epoch.ai) could not be fetched directly because the domain is not in the session's allowed network list, so all items come from WebSearch snippets (confidence set to secondary-source). Only two items were found for the window: a Data Insight dated 2026-12-03 and a Gradient Updates post stamped 2026-12-02 (original publication date uncertain). Search also surfaced an Epoch data insight on agentic inference capacity growing 4.6x in a year versus 2.6x for compute capacity, but no URL or date was confirmed, so it is not included as an item. The full Gradient Updates and Latest index pages could not be checked, so other posts in 2026-11-25 to 2026-12-05 may exist. Allowing epoch.ai in the network settings and re-running would give a complete check. No earlier-run finding from 2026-08-29 was compared, so no updates or contradictions are noted."
+}
