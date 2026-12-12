@@ -91,3 +91,21 @@ rotation_history:
       ~2026-08-15 to 2026-08-29 window), which should be re-checked once
       access constraints are resolved rather than assumed to mean no new
       evaluator output existed.
+  - run_date: "2026-12-12"
+    iso_week: "2026-W50"
+    note: >
+      No runs were produced for 2026-W36 through 2026-W49; this run used the
+      full default target list with a 2026-12-02 to 2026-12-12 window. The
+      egress problem flagged in W35 persists and is now near-total: WebFetch
+      failed (DNS / host not resolvable) for every target domain except
+      anthropic.com, so 30 of 34 items rest on WebSearch snippets only
+      (4 primary-confirmed, 10 primary-inferred, 20 secondary-source). Five
+      targets returned zero items (Meta AI, Microsoft, Sakana AI, MIT CSAIL,
+      CMU RI) -- a collection gap, not confirmed absence of news. This must
+      be fixed in the environment's network policy before coverage can be
+      trusted. Diversity: OpenAI + Anthropic fell to 9 of 34 cited items
+      (~26%, down from ~40% in W35). Evaluator coverage reversed its earlier
+      thinness (METR 4, AISI 5, Epoch 6 = 15 of 34, ~44%), partly because
+      search snippets of evaluator sites were richer than of lab sites --
+      watch whether evaluators now dominate once direct fetch is restored.
+      Academic coverage remains thin and mostly out-of-window or undated.
