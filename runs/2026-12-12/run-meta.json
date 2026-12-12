@@ -1,0 +1,8 @@
+{
+  "run_date": "2026-12-12",
+  "iso_week": "2026-W50",
+  "collection_started_utc": "2026-12-12T00:04:50Z",
+  "collection_window": "2026-12-02 to 2026-12-12",
+  "targets_dispatched": 15,
+  "notes": "Previous run was 2026-08-29 (2026-W35); weeks W36-W49 were not produced. WebFetch failed (DNS/host not resolvable) for almost every target domain this run; only the Anthropic collector reported successful WebFetch digests. Most items rest on WebSearch snippets and carry secondary-source or primary-inferred confidence. Orchestrator saved subagent JSON verbatim except: normalized collector/target names, moved a stray top-level 'notes' field into coverage_note (Sakana AI), and appended bracketed [Orchestrator note: ...] annotations to a few item notes flagging duplicates or anomalies."
+}
