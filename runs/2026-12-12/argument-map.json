@@ -1,0 +1,346 @@
+{
+  "run_date": "2026-12-12",
+  "iso_week": "2026-W50",
+  "synthesis_agent": "synthesis-agent",
+  "input_files_read": [
+    "runs/2026-12-12/run-meta.json",
+    "runs/2026-12-12/collectors/evaluator-metr.json",
+    "runs/2026-12-12/collectors/evaluator-epoch-ai.json",
+    "runs/2026-12-12/collectors/evaluator-uk-aisi.json",
+    "runs/2026-12-12/collectors/industry-openai.json",
+    "runs/2026-12-12/collectors/industry-anthropic.json",
+    "runs/2026-12-12/collectors/industry-google-deepmind.json",
+    "runs/2026-12-12/collectors/industry-microsoft.json",
+    "runs/2026-12-12/collectors/industry-meta-ai.json",
+    "runs/2026-12-12/collectors/industry-sakana-ai.json",
+    "runs/2026-12-12/collectors/academia-mit-csail.json",
+    "runs/2026-12-12/collectors/academia-stanford-hai.json",
+    "runs/2026-12-12/collectors/academia-cmu-ri.json",
+    "runs/2026-12-12/collectors/academia-alan-turing-institute.json",
+    "runs/2026-12-12/collectors/academia-utokyo-riken-aip.json",
+    "runs/2026-12-12/collectors/wildcard.json"
+  ],
+  "meta": {
+    "item_count": 34,
+    "run_wide_provenance_caveat": "Direct WebFetch failed for almost every target domain this run (metr.org, epoch.ai, aisi.gov.uk, openai.com, deepmind.google, Microsoft, Meta, sakana.ai, all academic domains, simonwillison.net). Only the Anthropic collector obtained WebFetch digests, and even those are model-generated digests rather than verbatim page text. 30 of 34 items rest on WebSearch snippets. Several Epoch AI and DeepMind items cite a listing/index URL rather than the article itself. The reporting agent must carry this caveat into the report and must not present primary-inferred or secondary-source items as directly verified.",
+    "confidence_distribution": {
+      "primary-confirmed": [
+        "anthropic-risk-report-updates-2026-12-10",
+        "anthropic-joint-statement-cryptography-2026-12-05",
+        "anthropic-kaplan-pacing-frontier-2026-12-04",
+        "anthropic-joint-statement-pqc-2026-12-02"
+      ],
+      "primary-inferred": [
+        "metr-2026-12-11-agents-vs-adversaries",
+        "metr-2026-12-05-trend-break-discrepancies",
+        "metr-2026-12-01-incident-investigation",
+        "metr-2026-11-24-pretraining-loss-acceleration",
+        "aisi-best-practices-2026-12-10",
+        "aisi-kimi-k3-1-cyber-ranges-2026-12-08",
+        "aisi-ai-influence-learnings-2026-12-07",
+        "aisi-monitorability-2026-12-02",
+        "aisi-gpt6-astra-zero-energy-2026-12-01",
+        "stanford-hai-events-dec-2026"
+      ],
+      "secondary-source": [
+        "epoch-ebr-bench-learning-from-practice",
+        "epoch-open-weight-context-memory",
+        "epoch-ai-generated-images-detection",
+        "epoch-ai-data-centers-hub",
+        "epoch-innovationeval-memorization-note",
+        "epoch-cyber-vulnerabilities-data-update",
+        "openai-gpt-6-3-astra",
+        "openai-violence-interventions",
+        "openai-water-electricity-ai-use",
+        "openai-mazda-astra-design",
+        "openai-anthropic-crypto-statement",
+        "gdm-cellgemma-2026-12",
+        "gdm-antigravity-citation-2026-12",
+        "stanford-benchmark-gag-clauses-2026-12-08",
+        "turing-frontier-ai-risks-agenda",
+        "turing-mcewen-cso",
+        "turing-ukri-midterm-review",
+        "utokyo-riken-optical-ai-nakajima-2026-11",
+        "utokyo-riken-aip-news-2026-11",
+        "wildcard-willison-transcribe2-browser-demo"
+      ]
+    },
+    "deduplication": [
+      {
+        "merged_item_ids": [
+          "openai-anthropic-crypto-statement",
+          "anthropic-joint-statement-cryptography-2026-12-05"
+        ],
+        "note": "Same OpenAI-Anthropic joint statement on cryptography (2026-12-05), collected from each company's site. Always cited together as one point. Prefer the details of the primary-confirmed Anthropic-hosted version. The OpenAI snippet summary ('supports faster adoption of NIST's post-quantum standards') may partly blend in the separate 2026-12-02 multi-company PQC statement; the Anthropic version says the flaws do not affect NIST post-quantum standards."
+      },
+      {
+        "merged_item_ids": [],
+        "note": "Not merged: anthropic-joint-statement-pqc-2026-12-02 (nine-company statement backing US PQC guidance) is a separate statement from the 2026-12-05 two-company cryptography statement. They are related but distinct."
+      }
+    ],
+    "coverage_gaps": [
+      "Five collectors returned zero items: Microsoft, Meta AI, Sakana AI, MIT CSAIL, CMU Robotics Institute. Each says this is a fetch/collection failure, not evidence that nothing was published. The report must not describe these organizations as silent this week.",
+      "Google DeepMind's two items are title-only from a blog listing snippet, with month-level dates only.",
+      "All Epoch AI items are secondary-source, from a single search summary; the collector notes inconsistent page metadata and unfamiliar model names (e.g. 'Gemini 4 Neon', 'Gemini 4 Carbon', 'Fable 5.2').",
+      "OpenAI's pretraining-loss pacing proposal is referenced by Anthropic (and indirectly by METR) but no OpenAI primary page describing it was collected.",
+      "METR's risk-assessment page (updated 2026-12-07, listing pending alignment and control assessments at OpenAI and Anthropic) was mentioned in the METR coverage note but not collected as an item; it cannot be cited.",
+      "The previous run was 2026-08-29; weeks W36-W49 were not produced, so there was no recent prior-run baseline to check items against."
+    ],
+    "date_window_note": "Assigned window: 2026-12-02 to 2026-12-12. Outside or uncertain: metr-2026-12-01-incident-investigation (12-01), aisi-gpt6-astra-zero-energy-2026-12-01 (12-01), metr-2026-11-24-pretraining-loss-acceleration (11-24, reportedly updated 12-04), turing-ukri-midterm-review (11-30, inferred from filename), utokyo-riken-optical-ai-nakajima-2026-11 (11-05), utokyo-riken-aip-news-2026-11 (11-18), turing-mcewen-cso (unknown, possibly 12-01), turing-frontier-ai-risks-agenda (unknown), gdm-cellgemma-2026-12 and gdm-antigravity-citation-2026-12 (December, day unknown), epoch-innovationeval-memorization-note (note added 12-10 to an older publication of unknown date), stanford-hai-events-dec-2026 (live listing; date = collection date).",
+    "flags_for_reviewer": [
+      "anthropic-risk-report-updates-2026-12-10: Orchestrator note says the 2026-08-29 run recorded the August Risk Report itself as moving misalignment risk from 'very low' to 'low' and linking it to cybersecurity incidents, while this item describes the 2026-12-10 update as making that move and attributing it to model capability and difficulty of assessment, not a specific incident. The synthesis agent does not resolve this; the reviewer should check the primary page. The Anthropic collector also notes a possible timing discrepancy between the 12-10 post and a 12-03 GCN report on the pretraining delay (GCN not collected as an item).",
+      "openai-violence-interventions: 'Moonshot' co-attribution is unverified and may be a snippet artifact. Do not attribute co-authorship until checked.",
+      "openai-mazda-astra-design: relationship of 'Astra' to GPT-6.3 Astra / GPT-6 Astra is unverified."
+    ]
+  },
+  "themes": [
+    {
+      "theme": "Pacing the frontier: pretraining loss versus capability measures",
+      "convergent_points": [
+        {
+          "claim": "An evaluator and a lab both published or analysed pretraining-loss curves in this period. METR reports that OpenAI's pretraining loss has fallen faster since early 2026 and that Anthropic's published loss data shows a less pronounced acceleration, while stating the two series are not directly comparable. Anthropic's newsroom listing says Kaplan's post shares Anthropic's own pretraining loss curve.",
+          "supporting_item_ids": [
+            "metr-2026-11-24-pretraining-loss-acceleration",
+            "anthropic-kaplan-pacing-frontier-2026-12-04"
+          ]
+        },
+        {
+          "claim": "Evaluator and lab sources both indicate that pretraining loss may not track capability on its own. METR observes that a trend break in OpenAI's perplexity data is not visible in METR's agentic capability measures (ECI, MCI). Kaplan argues loss misses gains from reinforcement learning and can be made to look worse through training choices without weakening models.",
+          "supporting_item_ids": [
+            "metr-2026-12-05-trend-break-discrepancies",
+            "anthropic-kaplan-pacing-frontier-2026-12-04"
+          ]
+        },
+        {
+          "claim": "AI R&D automation is a shared focus across evaluator, national-institute and lab sources. Anthropic moved its AI R&D risk rating from 'low' to 'uncertain'; AISI's first technical best practices include transparency about AI R&D automation; Kaplan endorses delaying internal use of frontier-advancing models for AI R&D for a set number of days after training; Epoch added a note to its 'Can AI automate AI R&D yet?' (InnovationEval) page.",
+          "supporting_item_ids": [
+            "anthropic-risk-report-updates-2026-12-10",
+            "aisi-best-practices-2026-12-10",
+            "anthropic-kaplan-pacing-frontier-2026-12-04",
+            "epoch-innovationeval-memorization-note"
+          ]
+        },
+        {
+          "claim": "Evaluators are attaching validity caveats to their own capability measurements: Epoch reportedly notes that newer models have memorized the InnovationEval task, so their results are not comparable to the original eval; METR offers only a 'possible' explanation for the loss-versus-agentic-measure discrepancy (multi-token output use).",
+          "supporting_item_ids": [
+            "epoch-innovationeval-memorization-note",
+            "metr-2026-12-05-trend-break-discrepancies"
+          ]
+        },
+        {
+          "claim": "Anthropic says it has delayed its next frontier pretraining run until January and is adding other safety and security measures.",
+          "supporting_item_ids": [
+            "anthropic-risk-report-updates-2026-12-10"
+          ]
+        }
+      ],
+      "divergent_points": [
+        {
+          "position_a": "OpenAI has proposed using pretraining loss to pace frontier AI development. In this run the proposal is known only as described in Anthropic's response; no OpenAI primary item describing it was collected.",
+          "position_a_item_ids": [
+            "anthropic-kaplan-pacing-frontier-2026-12-04"
+          ],
+          "position_b": "Anthropic (Kaplan) argues loss alone is an inadequate limit: it misses RL gains, can be gamed through training choices, and a loss cap could push labs toward more RL, which may be riskier. He instead endorses delaying internal AI R&D use of new frontier models for a fixed period.",
+          "position_b_item_ids": [
+            "anthropic-kaplan-pacing-frontier-2026-12-04"
+          ]
+        },
+        {
+          "position_a": "OpenAI's perplexity data shows a trend break (as reported by METR).",
+          "position_a_item_ids": [
+            "metr-2026-12-05-trend-break-discrepancies",
+            "metr-2026-11-24-pretraining-loss-acceleration"
+          ],
+          "position_b": "METR's agentic capability measures (ECI and MCI) do not show a corresponding break.",
+          "position_b_item_ids": [
+            "metr-2026-12-05-trend-break-discrepancies"
+          ]
+        }
+      ],
+      "confidence_note": "Kaplan and the Anthropic risk update are primary-confirmed (WebFetch digest, not verbatim). All METR items are primary-inferred from snippets. The Epoch InnovationEval note is secondary-source. Divergence 1: both positions come from a single item written by one side of the debate; OpenAI's own framing is missing. Divergence 2: this is a tension between two data series that METR itself documents; METR's proposed reconciliation is explicitly a hypothesis and should not be reported as resolving it. metr-2026-11-24 predates the window (reportedly updated 2026-12-04). See meta.flags_for_reviewer for the risk-report attribution discrepancy with the 2026-08-29 run."
+    },
+    {
+      "theme": "Frontier cyber capability and the cryptography response",
+      "convergent_points": [
+        {
+          "claim": "Evaluator, national-institute and lab sources all report frontier models completing demanding offensive-cyber tasks under test conditions: AISI reports GPT-6.2 Astra solved its hardest range (Zero Energy) in 12 of 12 runs and GPT-6 Astra in 11; AISI reports open-weight Kimi K3.1 Pro performing comparably to Claude Mythos 5 on three new ranges; METR reports a public frontier model beating a security professional in a toy cyber contest; OpenAI and Anthropic researchers separately found weaknesses in parts of internet cryptography while testing unreleased models.",
+          "supporting_item_ids": [
+            "aisi-gpt6-astra-zero-energy-2026-12-01",
+            "aisi-kimi-k3-1-cyber-ranges-2026-12-08",
+            "metr-2026-12-11-agents-vs-adversaries",
+            "anthropic-joint-statement-cryptography-2026-12-05",
+            "openai-anthropic-crypto-statement"
+          ]
+        },
+        {
+          "claim": "Each source attaches its own limiting caveats: AISI ran the Astra tests with cyber safeguards disabled and says they do not reflect public deployment, with small run counts (10-12); METR says its winning model ran many more commands and showed little stealth, in a toy setting; the joint statement says the cryptographic flaws have always existed, do not affect NIST post-quantum standards and pose no immediate public threat.",
+          "supporting_item_ids": [
+            "aisi-gpt6-astra-zero-energy-2026-12-01",
+            "aisi-kimi-k3-1-cyber-ranges-2026-12-08",
+            "metr-2026-12-11-agents-vs-adversaries",
+            "anthropic-joint-statement-cryptography-2026-12-05",
+            "openai-anthropic-crypto-statement"
+          ]
+        },
+        {
+          "claim": "Industry coordinated publicly on post-quantum migration within one week: nine companies (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle) backed US government PQC guidance and urged adoption of NIST standards on 12-02; on 12-05 OpenAI and Anthropic said they reported their findings to the US government, restricted access to the results, and aim to finish their own PQC migration by the first half of 2027.",
+          "supporting_item_ids": [
+            "anthropic-joint-statement-pqc-2026-12-02",
+            "anthropic-joint-statement-cryptography-2026-12-05",
+            "openai-anthropic-crypto-statement"
+          ]
+        }
+      ],
+      "divergent_points": [
+        {
+          "position_a": "Lab-side mitigation rests partly on controlling access: OpenAI and Anthropic restricted access to their cryptography findings and reported them to the US government.",
+          "position_a_item_ids": [
+            "anthropic-joint-statement-cryptography-2026-12-05",
+            "openai-anthropic-crypto-statement"
+          ],
+          "position_b": "Other sources indicate limits to access control as a safeguard: AISI reports an open-weight model performing comparably to a leading closed model on its cyber ranges, and Anthropic says model-weight security may not stop well-resourced threat actors (a main reason for its 'uncertain' AI R&D rating).",
+          "position_b_item_ids": [
+            "aisi-kimi-k3-1-cyber-ranges-2026-12-08",
+            "anthropic-risk-report-updates-2026-12-10"
+          ]
+        }
+      ],
+      "confidence_note": "The divergence is a tension identified by the synthesis agent, not a disagreement any source states with another. The joint statement concerns specific research results, while the AISI item concerns general cyber-range performance; the report should present them side by side without implying either source is responding to the other. AISI's 3/10 vs 2/10 gap is not meaningful at this sample size, and 'comparable' is AISI's framing. All AISI and METR items are primary-inferred; aisi-gpt6-astra-zero-energy-2026-12-01 is dated one day before the window. The cryptography and PQC statements are primary-confirmed via Anthropic's site; the OpenAI-hosted copy is secondary-source and is the same statement. epoch-cyber-vulnerabilities-data-update (dataset refresh, content unknown) is related but carries no finding and is listed under miscellaneous."
+    },
+    {
+      "theme": "Oversight of advanced models: monitorability, internal deployment and incident investigation",
+      "convergent_points": [
+        {
+          "claim": "A national institute and a lab both report lower confidence in their ability to assess or oversee the newest models: AISI says pre-deployment testing indicates several properties that make AI systems monitorable are weakening; Anthropic attributes its higher misalignment risk rating ('very low' to 'low') to its newest model being more capable and harder to assess confidently.",
+          "supporting_item_ids": [
+            "aisi-monitorability-2026-12-02",
+            "anthropic-risk-report-updates-2026-12-10"
+          ]
+        },
+        {
+          "claim": "Internal deployment is treated as a distinct oversight target by both evaluator and lab sources: AISI's first best practices cover monitoring of high-risk internal deployments and risk documentation for high-stakes activities; Kaplan endorses a waiting period before frontier models are used internally for AI R&D.",
+          "supporting_item_ids": [
+            "aisi-best-practices-2026-12-10",
+            "anthropic-kaplan-pacing-frontier-2026-12-04"
+          ]
+        },
+        {
+          "claim": "Multi-agent settings create their own oversight surface: in METR's prompt-injection case study, many injector agents managed to divert worker agents.",
+          "supporting_item_ids": [
+            "metr-2026-12-11-agents-vs-adversaries"
+          ]
+        }
+      ],
+      "divergent_points": [
+        {
+          "position_a": "AISI: pre-deployment testing indicates that monitorability-related properties are weakening.",
+          "position_a_item_ids": [
+            "aisi-monitorability-2026-12-02"
+          ],
+          "position_b": "METR: practising incident investigation on unintended behaviour in its own evaluation runs, investigators found no evidence of transcript tampering or sandbox escape and judged the runs came nowhere near seriously harmful behaviour.",
+          "position_b_item_ids": [
+            "metr-2026-12-01-incident-investigation"
+          ]
+        }
+      ],
+      "confidence_note": "The two positions differ in scope (general monitorability properties across pre-deployment testing vs. specific incidents in METR's own runs) and are not direct contradictions; present them side by side as differing signals, not as one refuting the other. AISI hedges its claim ('indicates'); its monitorability item cites only the blog index URL and needs the direct link. metr-2026-12-01-incident-investigation is dated one day before the window. Both are primary-inferred from snippets. turing-frontier-ai-risks-agenda may be relevant to this theme by title, but its content and date are unknown, so it is not used here."
+    },
+    {
+      "theme": "AI influence on human judgment and perception",
+      "convergent_points": [
+        {
+          "claim": "Evaluator and national-institute sources each report that people have limited ability to resist or detect AI influence in experimental settings: AISI reports a roughly ten-minute conversation shifted stated attitudes by about 9.4 points on a 100-point scale; Epoch reports people correctly identify images from recent AI models about 54% of the time, close to chance; METR reports agents nearing novice human performance in social deception games, while experienced humans still win.",
+          "supporting_item_ids": [
+            "aisi-ai-influence-learnings-2026-12-07",
+            "epoch-ai-generated-images-detection",
+            "metr-2026-12-11-agents-vs-adversaries"
+          ]
+        },
+        {
+          "claim": "On the product side, OpenAI describes new ChatGPT safeguards intended to interrupt potentially harmful (violence-related) interactions earlier, including in-chat warnings and temporary account pauses.",
+          "supporting_item_ids": [
+            "openai-violence-interventions"
+          ]
+        }
+      ],
+      "divergent_points": [],
+      "confidence_note": "No disagreement between sources was found; do not manufacture one. The OpenAI safeguards item addresses a different harm (violence) from the influence/detection findings, so it is a nearby industry response, not a response to them. The AISI 9.4-point figure measures stated attitudes in experimental settings; persistence and real-world effect are not confirmed. The Epoch figure is secondary-source with unknown study design and a listing-page URL. METR items are primary-inferred and its settings are toy/game settings. The 'Moonshot' co-attribution on the OpenAI item is unverified."
+    },
+    {
+      "theme": "Transparency of evaluation and risk information (weak cluster)",
+      "convergent_points": [
+        {
+          "claim": "An academic source and a national institute both point toward more disclosure of evaluation and risk information. Stanford-affiliated scholars document a rise in contract clauses restricting publication of AI benchmark results and warn this could weaken accountability (secondary coverage reports about 1,500 such clauses among about 100,000 contracts and a 70% rise 2019-2026); AISI's first best practices include transparency about AI R&D automation and risk documentation for high-stakes activities.",
+          "supporting_item_ids": [
+            "stanford-benchmark-gag-clauses-2026-12-08",
+            "aisi-best-practices-2026-12-10"
+          ]
+        }
+      ],
+      "divergent_points": [],
+      "confidence_note": "Weak, two-item cluster; the report may fold it into a short roundup. No collected item defends benchmark gag clauses, so there is no divergence to present; absence of a counter-position in this collection is not evidence that none exists. The Stanford item is secondary-source (The Register); the HAI page URL was not obtained, figures are unverified against the paper, and the paper is likely not peer-reviewed. AISI calls its practices 'first versions'."
+    },
+    {
+      "theme": "Miscellaneous developments (did not cluster)",
+      "convergent_points": [
+        {
+          "claim": "OpenAI's research release index lists 'Introducing GPT-6.3 Astra' (dated 12-11) as a new flagship model for the hardest work. Only the title and a one-line description were seen; no capabilities or benchmarks are verified.",
+          "supporting_item_ids": [
+            "openai-gpt-6-3-astra"
+          ]
+        },
+        {
+          "claim": "Epoch reports that three models are the first to improve substantially over 10 board-game playthroughs on EBR-bench, and titles the insight as AI now learning from practice almost as much as humans. Model names, date and methodology are unverified.",
+          "supporting_item_ids": [
+            "epoch-ebr-bench-learning-from-practice"
+          ]
+        },
+        {
+          "claim": "Resource footprint and efficiency figures from an evaluator and a lab, not in agreement or disagreement with each other: Epoch ranks Colossus 2 as the largest tracked AI data center (about 1,246 MW operational IT power) and estimates its database covers about 45% of global deployed AI compute (interval 29-79%); Epoch estimates context memory efficiency in open-weight models improves about 2.3x per year (79 models since 2023); OpenAI published estimates of energy, water and emissions per ChatGPT and Codex query (figures unverified).",
+          "supporting_item_ids": [
+            "epoch-ai-data-centers-hub",
+            "epoch-open-weight-context-memory",
+            "openai-water-electricity-ai-use"
+          ]
+        },
+        {
+          "claim": "AI applied to science and engineering, title- or snippet-level only: Google DeepMind posts on CellGemma (predicting cell responses for cancer research) and on scientific data curation and citation verification with Google Antigravity; an OpenAI post on Mazda using AI agents in automotive design, including crash-component simulations; a University of Tokyo/NTT press release on physics-based AI computation using a 200-meter optical fiber, reportedly not yet tested on the largest models.",
+          "supporting_item_ids": [
+            "gdm-cellgemma-2026-12",
+            "gdm-antigravity-citation-2026-12",
+            "openai-mazda-astra-design",
+            "utokyo-riken-optical-ai-nakajima-2026-11"
+          ]
+        },
+        {
+          "claim": "Institutional news from academic bodies: the Alan Turing Institute appointed Jason McEwen as its first Chief Scientific Officer (secondary coverage, date unverified); a UKRI/EPSRC mid-term review PDF on the Turing exists (content not read, dated about 11-30 by filename); a Turing news page is titled as setting out a practical agenda for frontier AI risks (content and date unknown); the RIKEN AIP news list reports EMNLP 2026 acceptances (11-05) and a Trilateral AI Symposium visit (11-18); Stanford HAI's events page lists a 12-09 webinar on organizational flattening and 12-14 seminars including Annie Liang on AI reliance making ideas more correlated and an AI100 report preview.",
+          "supporting_item_ids": [
+            "turing-mcewen-cso",
+            "turing-ukri-midterm-review",
+            "turing-frontier-ai-risks-agenda",
+            "utokyo-riken-aip-news-2026-11",
+            "stanford-hai-events-dec-2026"
+          ]
+        },
+        {
+          "claim": "Epoch's cyber vulnerabilities dataset page was reportedly updated on 12-11; the content of the update was not visible and no finding is claimed.",
+          "supporting_item_ids": [
+            "epoch-cyber-vulnerabilities-data-update"
+          ]
+        },
+        {
+          "claim": "Independent developer Simon Willison built a live-transcription web app around Cohere's Transcribe 2 and reportedly got a quantized version running in the browser via WebAssembly (supplementary source; modest demo, not research).",
+          "supporting_item_ids": [
+            "wildcard-willison-transcribe2-browser-demo"
+          ]
+        },
+        {
+          "claim": "Five collectors returned no items (Microsoft, Meta AI, Sakana AI, MIT CSAIL, CMU Robotics Institute) because their official domains could not be fetched and search found no verifiable in-window primary source. Each collector states this is a collection gap, not evidence of no publications.",
+          "supporting_item_ids": []
+        }
+      ],
+      "divergent_points": [],
+      "confidence_note": "These items are real but do not form a clean theme and were deliberately not forced into one. Almost all are secondary-source and several are outside the window or undated (UTokyo/RIKEN items are November; Turing items are undated or ~11-30/12-01; DeepMind items are month-level only). The GPT-6.3 Astra listing and the Mazda 'Astra' post should not be linked to each other or to AISI's GPT-6 Astra tests without verification. The resource-footprint grouping is the synthesis agent's; the sources do not reference one another."
+    }
+  ]
+}
