@@ -1,0 +1,20 @@
+{
+  "collector": "industry-leader-collector",
+  "target": "Google DeepMind",
+  "run_date": "2026-12-19",
+  "items": [
+    {
+      "id": "gdm-cellgemma-2026-12",
+      "title": "DeepMind releases CellGemma, an open model for predicting cell responses",
+      "summary_en": "Google DeepMind describes CellGemma as an open foundation model that predicts how human cells respond to drugs, immune signaling proteins and genetic changes. It is built on the Gemma 4 E4B architecture and released under Apache 2.0. In a proof-of-concept test, drugs it prioritized raised GPNMB levels in thyroid cancer cell lines, and the cells then became vulnerable to GPNMB-targeting CAR T cells. Google says it is a research tool, not for clinical use.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "source_name": "Google Official Blog (DeepMind section)",
+      "published_date": "2026-12-01",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Could not fetch deepmind.google (domain not resolvable in this session). Details come from WebSearch result snippets of the official blog.google post and the DeepMind model page (https://deepmind.google/models/gemma/cellgemma/). The page itself was not read. The 1 December date is approximate (search says 'around December 1'). The deepmind.google index lists it as December 2026. This is slightly before the 9 Dec window start but is the newest confirmed DeepMind item. Technical figures (564M cell states, 32 benchmarks) are from the search summary only and were not verified."
+    }
+  ],
+  "coverage_note": "Collection was limited. deepmind.google could not be fetched (network domain not allowed in this session; it needs to be allowed in the session's network settings), so only WebSearch results were available. One DeepMind item was confirmed (CellGemma, around 2026-12-01). Search snippets also mention an Antigravity-based citation verification post (December 2026) and AlphaProof Code (November 2026) on the DeepMind blog index. I could not find their URLs or exact dates, so I did not create items for them. No other primary DeepMind publications dated 2026-12-09 to 2026-12-19 were found, and this does not prove none exist. Re-run once deepmind.google is reachable. Notes for other targets: a Google Research post, 'Google Research 2026: Asking bold questions, accelerating breakthroughs' (https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/), is dated 2026-12-15 in the search snippet. It is Google Research, not DeepMind, so no item was created. The Fortune UK-government partnership coverage is from December 2025 and was excluded."
+}

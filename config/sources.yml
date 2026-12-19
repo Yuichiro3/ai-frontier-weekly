@@ -91,3 +91,25 @@ rotation_history:
       ~2026-08-15 to 2026-08-29 window), which should be re-checked once
       access constraints are resolved rather than assumed to mean no new
       evaluator output existed.
+  - run_date: "2026-12-19"
+    iso_week: "2026-W51"
+    note: >
+      No runs were produced for 2026-W36 through 2026-W50; this run picked
+      back up with the full default target list (15 collector calls). The
+      environment-wide egress restriction flagged in W35 is STILL in place:
+      direct WebFetch failed (DNS/allowlist) for almost every target domain,
+      including metr.org, aisi.gov.uk, epoch.ai, openai.com, deepmind.google,
+      ai.meta.com, about.fb.com, sakana.ai, csail.mit.edu, ri.cmu.edu,
+      hai.stanford.edu, turing.ac.uk, aip.riken.jp and u-tokyo.ac.jp. Only
+      the Microsoft Research blog index and the anthropic.com/news index were
+      readable. Four targets returned zero items (MIT CSAIL, CMU RI,
+      UTokyo/RIKEN AIP, wildcard); UTokyo/RIKEN AIP has now been empty for
+      three tracked runs in a row. Only 3 of 37 items are primary-confirmed.
+      Diversity flag: four domains (anthropic.com, epoch.ai, metr.org,
+      aisi.gov.uk) supply 23 of 37 items (~62%), and evaluators alone supply
+      17 of 37 (~46%). This reverses the W33/W35 "thin evaluator" pattern, but
+      academic sources are now the thin category -- all 5 academic items are
+      secondary-source governance/event news, with no technical research.
+      OpenAI+Anthropic share fell to 7 of 37 (~19%) from ~40% in W35. Priority
+      for the next run: fix network egress before re-running, and give the
+      academia collectors alternate routes (arXiv listings, MIT News).

@@ -1,0 +1,7 @@
+{
+  "collector": "academia-collector",
+  "target": "University of Tokyo / RIKEN AIP",
+  "run_date": "2026-12-19",
+  "items": [],
+  "coverage_note": "Direct WebFetch FAILED again this run: aip.riken.jp and www.u-tokyo.ac.jp both returned getaddrinfo ENOTFOUND, which means the hosts are outside the session's allowed network domains. Both hosts need to be added to the session's network allowlist before direct collection can work. One WebSearch was run as a fallback. It found no University of Tokyo or RIKEN AIP item dated 2026-12-05 to 2026-12-19. The newest dated results were a RIKEN AIP release of 2026-07-03 (ALS identification from blood gene expression) and a 2026-03-10 release (Japanese medical multimodal model, 14.2B parameters, co-affiliated with UTokyo RCAST). Both are outside the window, and I did not verify either one at its source page, so I did not include them as items. The search index may simply lag, so this is NOT confirmation that nothing was published. Treat this week's coverage for this target as a gap. Re-run after the hosts are allowed, or reassign to the Orchestrator for a different route. No URLs, dates or quotes were invented."
+}

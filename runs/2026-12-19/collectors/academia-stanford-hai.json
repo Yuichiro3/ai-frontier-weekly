@@ -1,0 +1,32 @@
+{
+  "collector": "academia-collector",
+  "target": "Stanford HAI",
+  "run_date": "2026-12-19",
+  "items": [
+    {
+      "id": "stanford-seminars-roundup-2026-12-14",
+      "title": "Stanford HAI publishes roundup of six recent seminars on AI research",
+      "summary_en": "A Stanford HAI news piece recaps six recent seminars. Topics reportedly include AI world models and their governance, US-China stability with Taiwan at the center, and how workers adopt AI tools.",
+      "source_url": "https://hai.stanford.edu/news/from-the-workplace-to-the-world-stage-six-stanford-hai-seminars-explore-the-latest-ai-research",
+      "source_name": "Stanford HAI News",
+      "published_date": "2026-12-14",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "WebFetch to hai.stanford.edu failed (host not in the session's allowed network domains). The title, date and topics come only from a WebSearch result summary, and I did not read the page itself. The date and topic list need human verification. hai.stanford.edu has to be allowed in the session's network settings for direct verification."
+    },
+    {
+      "id": "stanford-restructuring-ais-next-era",
+      "title": "Stanford HAI article on why Stanford is restructuring for AI's next era",
+      "summary_en": "A Stanford HAI news article about Stanford restructuring itself for the next phase of AI. Only the title and URL surfaced in search; content and details were not verified.",
+      "source_url": "https://hai.stanford.edu/news/why-stanford-is-restructuring-for-ais-next-era",
+      "source_name": "Stanford HAI News",
+      "published_date": "unknown",
+      "category": "policy",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "Publication date not found and the page was not read, so it may fall outside the 2026-12-05 to 2026-12-19 window. Include only after a human checks the date and content."
+    }
+  ],
+  "coverage_note": "Direct access to hai.stanford.edu was blocked (DNS failure; the domain is not in the session's allowed network list), so this run relied on one WebSearch. Only one item (2026-12-14) is confirmed in the window, and only via the search summary. The search found no HAI news dated after mid-December 2026. Older items it surfaced (Deb Raji joining HAI, 2026-10-14; AI labor-market tracking, 2026-10-21) are outside the window and were excluded. Coverage is likely incomplete."
+}

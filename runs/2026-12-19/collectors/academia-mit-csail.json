@@ -1,0 +1,7 @@
+{
+  "collector": "academia-collector",
+  "target": "MIT CSAIL",
+  "run_date": "2026-12-19",
+  "items": [],
+  "coverage_note": "No items could be verified for the 2026-12-05 to 2026-12-19 window. Both www.csail.mit.edu and news.mit.edu failed to resolve in this session (ENOTFOUND), so I could not read the CSAIL news page or the MIT News CSAIL feed. Those hosts must be added to the session's allowed network domains before a retry. WebSearch returned only snippets without reliable December 2026 dates. The items it surfaced were outside the window or undated: a CSAIL Alliances Agentic AI Summit on 2026-11-09 (secondary snippet only), a Pritzker Prize for AI in Science for Regina Barzilay and James Collins (no date seen), a CSAIL-Pegatron partnership (2026-2031, no date seen), and Srini Devadas's Eckert-Mauchly Award (no date seen). The memorization-risk-in-clinical-AI story (Ghassemi group, NeurIPS 2025 paper) dates from about January 2026 (news.mit.edu URL ends -0105), so it is out of window. I left all of these out rather than guess dates. This is a coverage gap in the collection, not evidence that CSAIL published nothing this week. Recommend a re-run, or reassignment to another agent, once network access is fixed."
+}

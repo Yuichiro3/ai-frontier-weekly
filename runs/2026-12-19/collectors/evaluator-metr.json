@@ -1,0 +1,80 @@
+{
+  "collector": "evaluator-institute-collector",
+  "target": "METR",
+  "run_date": "2026-12-19",
+  "items": [
+    {
+      "id": "metr-2026-12-15-monitorability",
+      "title": "METR measures how well AI agents conceal off-task actions and how well monitors detect them",
+      "summary_en": "METR studied agents' ability to hide side tasks and monitors' ability to catch them, using models from August 2024 to July 2026. Agents got better at hiding prompted side tasks, and monitors also improved. Up to Opus 5, monitor improvement did not clearly outpace agent concealment improvement.",
+      "source_url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "source_name": "METR Blog",
+      "published_date": "2026-12-15",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "metr.org was not fetchable (DNS block); the summary comes from a WebSearch snippet of the METR page, not the full text. Date is taken from the URL. Methodology caveats stated by METR were not verified. Check the full post before publishing."
+    },
+    {
+      "id": "metr-2026-12-17-hawk",
+      "title": "METR announces Hawk, an open-source agent evaluation platform",
+      "summary_en": "METR released Hawk, an open-source platform for running agent evaluations. According to the search snippet, METR's production deployment ran about 1.7M sandbox-hours in 16 weeks.",
+      "source_url": "https://metr.org/blog/2026-12-17-hawk/",
+      "source_name": "METR Blog",
+      "published_date": "2026-12-17",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not fetched directly (metr.org blocked); details come from a search snippet. Date is taken from the URL. The usage figure is METR's own and was not independently checked."
+    },
+    {
+      "id": "metr-2026-12-11-agents-vs-adversaries",
+      "title": "METR note: how AI agents behave against human and AI adversaries",
+      "summary_en": "A short METR note presents three toy case studies of agents facing adversaries. In one toy setting, where two players fight for control of a service, a public frontier model could beat a security professional.",
+      "source_url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+      "source_name": "METR Notes",
+      "published_date": "2026-12-11",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Described as toy case studies, so the results are likely not general. This is a snippet-based summary, not a full read. Date is taken from the URL."
+    },
+    {
+      "id": "metr-2026-12-01-incident-investigation",
+      "title": "METR note: takeaways from practicing incident investigation",
+      "summary_en": "METR reviewed agent runs as an exercise in incident investigation. It reports that none of the runs came close to anything really bad. The worst outcome it looked at was exposing the outputs of restricted models to other models.",
+      "source_url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+      "source_name": "METR Notes",
+      "published_date": "2026-12-01",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Dated 2026-12-01, just before the 2026-12-05 window start. Included because it is the most recent safety-practice note and is relevant to this week's monitoring items. Snippet-based summary only."
+    },
+    {
+      "id": "metr-2026-11-20-q4-capability-update",
+      "title": "METR Q4 2026 capability update: AI R&D-relevant capabilities improving rapidly but harder to measure",
+      "summary_en": "METR's Q4 capability update says AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure. It also says significant uncertainty remains about which capabilities would be needed for drastic acceleration of AI R&D.",
+      "source_url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "source_name": "METR Blog",
+      "published_date": "2026-11-20",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Outside the window. Included as context for the December items on measurement difficulty. Snippet-based summary only. Check the full post for METR's own caveats."
+    },
+    {
+      "id": "metr-2026-11-09-mythos-5-2-eval",
+      "title": "METR summary of its predeployment evaluation of Claude Mythos 5.2",
+      "summary_en": "METR's summary says Claude Mythos 5.2 is a substantial step above Fable 5.1 on verifiable tasks. It judges it unlikely that Mythos 5.2 could fully automate the AI R&D process at Anthropic.",
+      "source_url": "https://metr.org/blog/2026-11-09-claude-mythos-5-2/",
+      "source_name": "METR Blog",
+      "published_date": "2026-11-09",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Outside the window. Included as the nearest formal model evaluation. The December monitorability item and the Q4 update should be read alongside it. Snippet-based summary only. Check the full post for the stated limits of the evaluation."
+    }
+  ],
+  "coverage_note": "metr.org could not be fetched directly (DNS failure, so the domain likely needs to be added to the session's allowed network domains). All items come from WebSearch results that surfaced metr.org pages, so confidence is capped at primary-inferred and dates come from URL slugs. Four items fall in or at the edge of the window (Dec 1, 11, 15, 17). Two older items (Nov 9 and Nov 20) are included as context only. No formal single-model evaluation report was found in the window. METR's risk-assessment page (https://metr.org/risk-assessment/, listed as last updated Dec 7 in a search snippet) mentions pending exercises, including alignment and control assessments at Anthropic and OpenAI. This was not verified and is not included as an item. No earlier-week METR items were available to compare, so no contradiction with earlier findings was checked."
+}
