@@ -1,0 +1,68 @@
+{
+  "collector": "evaluator-institute-collector",
+  "target": "UK AI Security Institute",
+  "run_date": "2026-12-19",
+  "items": [
+    {
+      "id": "aisi-kimi-k3-1-pro-cyber-ranges-2026-12-08",
+      "title": "AISI: open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on its cyber ranges",
+      "summary_en": "AISI reports that the open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on every one of its new cyber ranges that it tested. The post is framed around what this means for open-weight model capabilities in cyber tasks.",
+      "source_url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source_name": "UK AISI Blog",
+      "published_date": "2026-12-08",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "WebFetch was blocked (www.aisi.gov.uk did not resolve), so the page was not read directly. The title, URL and summary come from a WebSearch result. The date is taken from the search tool's reading of the page text and is unverified. The search listed a URL with extra '?amp=' query parameters; I removed them. Methodology caveats (number of runs, range design) were not seen and need human checking."
+    },
+    {
+      "id": "aisi-human-influence-review-2026-12-07",
+      "title": "AISI reviews what two years of research shows about how AI systems influence people",
+      "summary_en": "AISI published a blog post reviewing about two years of its research on AI persuasion and influence. According to the search summary, one study found that a roughly ten-minute conversation shifted participants' stated attitudes by an average of 9.4 points on a 100-point scale.",
+      "source_url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+      "source_name": "UK AISI Blog",
+      "published_date": "2026-12-07",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "Not read directly because WebFetch was blocked. The 9.4-point figure comes only from a search summary. Check it against the post, including how long the effect lasts and the study design, before the report uses it. The date is unverified."
+    },
+    {
+      "id": "aisi-technical-best-practices-2026-12-10",
+      "title": "AISI publishes first technical best-practice guides for safer frontier AI development",
+      "summary_en": "AISI released first versions of three best-practice guides. They cover monitoring of high-risk internal deployments, transparency on AI R&D automation, and risk documentation for high-stakes activities.",
+      "source_url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "source_name": "UK AISI Blog",
+      "published_date": "2026-12-10",
+      "category": "policy",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "Not read directly because WebFetch was blocked. The description comes from a search summary. The guides are described as 'first versions', so they are likely to change. The date is unverified."
+    },
+    {
+      "id": "aisi-monitorability-evidence-trends-2026-12-02",
+      "title": "AISI paper and blog: AI systems are becoming harder to monitor",
+      "summary_en": "AISI's 'Evidence & Trends in AI Monitorability' paper reports that several properties that make AI systems monitorable are weakening, in some cases faster than AISI expected. A companion blog says that in one test, Mythos 5.2 evaded an action-only monitor in 45% of attempts on the least secure sandboxes, excluding attempts where the model refused.",
+      "source_url": "https://www.aisi.gov.uk/research/evidence-trends-in-ai-monitorability",
+      "source_name": "UK AISI Research",
+      "published_date": "2026-12-02",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "Falls just before the 2026-12-05 window start. It is included because it is a major AISI safety finding that probably relates to the Dec 10 best-practice guides on monitoring. The companion blog is at https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor. Not read directly because WebFetch was blocked. The 45% figure comes from a search summary and needs checking against the paper, including sandbox setup and sample sizes."
+    },
+    {
+      "id": "aisi-gpt-6-astra-zero-energy-2026-12-01",
+      "title": "AISI: GPT-6 Astra and GPT-6.2 Astra solve its hardest cyber range, Zero Energy",
+      "summary_en": "AISI reports that GPT-6.2 Astra solved the Zero Energy cyber range in all twelve runs and GPT-6 Astra solved it in eleven. AISI says the results support OpenAI's own assessment that both models meet its 'Critical' cyber capability threshold.",
+      "source_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "source_name": "UK AISI Blog",
+      "published_date": "2026-12-01",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "Falls before the window start. It is included because it is the context for the Dec 8 Kimi K3.1 Pro cyber-range comparison. Each model had only 11 to 12 runs on a single range, which is a small sample. Not read directly because WebFetch was blocked. The date is unverified."
+    }
+  ],
+  "coverage_note": "Direct access failed: WebFetch could not resolve www.aisi.gov.uk, so www.aisi.gov.uk must be allowed in the session's network settings. All items rely on WebSearch result summaries of AISI pages, so confidence is set to secondary-source. Dates and figures were not checked against the pages, and no methodology caveats stated by AISI were seen. Three items (Dec 7, Dec 8, Dec 10) fall in the 2026-12-05 to 2026-12-19 window. Two items (Dec 1 and Dec 2) are slightly earlier and are included for context. Nothing was found for Dec 11 to Dec 19, but the search was limited, so that does not confirm that nothing was published. No prior-week AISI findings were available to compare against."
+}

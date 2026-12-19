@@ -1,0 +1,44 @@
+{
+  "collector": "academia-collector",
+  "target": "The Alan Turing Institute",
+  "run_date": "2026-12-19",
+  "items": [
+    {
+      "id": "turing-ukri-midterm-review",
+      "title": "UKRI midterm review finds Alan Turing Institute making positive progress",
+      "summary_en": "UKRI reports that an independent review rated the Turing Institute satisfactory against its midterm criteria. A search snippet says this confirms about £52.5M in core funding. Remaining asks reportedly include showing impact and value for money, finishing a future staffing model, and strengthening organisational resilience.",
+      "source_url": "https://www.ukri.org/news/review-finds-alan-turing-institute-is-making-positive-progress/",
+      "source_name": "UKRI News (funder, not Turing's own site)",
+      "published_date": "2026-11-30",
+      "category": "policy",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "Date and funding figure come from a WebSearch snippet only. The page could not be fetched because www.ukri.org is blocked in this session. The item falls just before the 2026-12-05 window start and is included as newly relevant context. It comes from the funder, not a Turing press release. Not independently verified."
+    },
+    {
+      "id": "turing-mcewen-cso",
+      "title": "Turing Institute names Jason McEwen first Chief Scientific Officer",
+      "summary_en": "Trade press reports that the institute appointed UCL professor Jason McEwen as its first Chief Scientific Officer, after he served as interim Chief Scientist. He is expected to lead the institute's science and innovation work.",
+      "source_url": "https://www.edtechinnovationhub.com/news/the-alan-turing-institute-appoints-jason-mcewen-as-its-first-chief-scientific-officer",
+      "source_name": "EdTech Innovation Hub (secondary)",
+      "published_date": "unknown",
+      "category": "policy",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "Publication date not visible in search results, so it may be outside the window. No Turing primary page was retrieved. Needs verification against turing.ac.uk."
+    },
+    {
+      "id": "turing-defence-pivot-ceo-exit",
+      "title": "Turing steps up defence work under government pressure; leadership turnover reported",
+      "summary_en": "Secondary outlets report that the institute agreed to government requests to expand work on defence, national security and sovereign capabilities. They also report the CEO stepping down and the chief scientist taking an acting CEO role. An earlier staff whistleblowing complaint to the charity regulator alleged mismanagement of public funds. The sources differ in tone. The funder's review is favourable, and the staff complaint is critical.",
+      "source_url": "https://www.theregister.com/2026/01/22/turing_institute_acting_ceo/",
+      "source_name": "The Register (secondary)",
+      "published_date": "2026-01-22",
+      "category": "policy",
+      "tone": "neutral",
+      "confidence": "secondary-source",
+      "notes": "The date comes from the URL path. The item is well outside the collection window and is background context only. Not fetched. Related coverage: https://www.timeshighereducation.com/node/738496 (defence work) and https://www.yahoo.com/news/articles/alan-turing-institute-accused-mismanagement-144211180.html (staff complaint). Claims need verification."
+    }
+  ],
+  "coverage_note": "Collection was limited. WebFetch could not resolve www.turing.ac.uk or www.ukri.org, so both would have to be allowed in the session's network settings to retrieve primary pages. Only one WebSearch was run. No Turing-authored press release, research output or preprint dated 2026-12-05 to 2026-12-19 was found, which does not mean none exists. All items are secondary-source and mostly governance or leadership news, with no technical research items. Re-run once turing.ac.uk is allowed."
+}

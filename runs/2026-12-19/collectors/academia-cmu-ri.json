@@ -1,0 +1,7 @@
+{
+  "collector": "academia-collector",
+  "target": "Carnegie Mellon University - Robotics Institute",
+  "run_date": "2026-12-19",
+  "items": [],
+  "coverage_note": "No items collected. Collection timestamp 2026-12-19T00:04Z. WebFetch to www.ri.cmu.edu failed with a DNS error (ENOTFOUND), so the host appears to be outside the session's allowed network domains. www.ri.cmu.edu has to be allowed in the session's network settings before it can be fetched. One WebSearch returned no Robotics Institute news dated 2026-12-05 to 2026-12-19. The newest results were from February 2026 and September 2026, and none carried a verifiable publication date inside the window. Those results included the Robotics Innovation Center opening and the BFM-Zero humanoid skills story. I left them out because their dates fall outside the window or could not be verified, and I did not want to guess at dates or URLs. This is a coverage gap, not evidence that CMU RI published nothing this week. The Orchestrator should re-run this target once ri.cmu.edu is reachable, or reassign it."
+}

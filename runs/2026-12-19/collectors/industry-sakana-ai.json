@@ -1,0 +1,22 @@
+{
+  "collector": "industry-leader-collector",
+  "target": "Sakana AI",
+  "run_date": "2026-12-19",
+  "collection_timestamp": "2026-12-19T00:04Z",
+  "items": [
+    {
+      "id": "sakana-startup-program-antler-2026-12-03",
+      "title": "Sakana AI announces Sakana Startup Program with Antler as first ecosystem partner",
+      "summary_en": "Sakana AI announced a startup program that gives early-stage companies API credits for its models. Antler is the first ecosystem partner. According to search-result excerpts of the official post, each Antler portfolio company can request up to $1,500 in credits, valid for six months and usable on Sakana Fugu Max and Sakana Namazu. Third-party coverage says founders apply through Antler's perks platform and Sakana makes the final approval decision.",
+      "source_url": "https://sakana.ai/feed",
+      "source_name": "Sakana AI Official Blog (RSS feed; exact post URL not retrieved)",
+      "published_date": "2026-12-03",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Published before the 2026-12-09 window start. Included only because it is the latest confirmed December item from this target. sakana.ai could not be fetched (host not in the session's allowed network domains), so the details come from WebSearch excerpts of the official feed. The 2026-12-03 date comes from search-result text, not from the post itself. The exact post URL is not confirmed, so the feed URL is given. Third-party sources (explainx.ai, AlphaSignal) mention EU/UK/Switzerland exclusions and an OpenAI-compatible API. The official post excerpt did not show these, so they are not verified. Post appeared in both English and Japanese."
+    }
+  ],
+  "coverage_note": "No Sakana AI item dated 2026-12-09 to 2026-12-19 could be confirmed. WebFetch of sakana.ai failed because the host is not allowed in this session, so only WebSearch excerpts were available. Search excerpts mention other blog posts, such as a Sakana Aquarium enterprise agent platform and a Japanese-government tie-up, but without dates, so they are not included. This is a collection gap, not proof that nothing was published. Re-run after sakana.ai is allowed in the session's network settings, or check https://sakana.ai/blog manually.",
+  "notes": "Earlier Sakana items seen in search results, left out as outside the window: Security Research Group launch (reported as 2026-11-20, https://sakana.ai/blog/); RSI Lab page (https://sakana.ai/rsi-lab/, date not confirmed); Sakana Fugu release (https://sakana.ai/fugu-release/, date not confirmed). Third-party items such as the-decoder, eWEEK, Digg and Contrary Research are not primary sources and were not used. Funding figures in secondary sources conflict and were not used. No official social-account or transcript content was reachable."
+}
