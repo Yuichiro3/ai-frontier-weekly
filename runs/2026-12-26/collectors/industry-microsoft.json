@@ -1,0 +1,68 @@
+{
+  "collector": "industry-leader-collector",
+  "target": "Microsoft",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "msft-2026-12-23-agentic-attacker-transcripts",
+      "title": "Microsoft publishes analysis of attackers' conversations with their AI agents",
+      "summary_en": "Microsoft Security Research and Microsoft Threat Intelligence examined exposed attacker servers that held files, configurations and conversations from agentic offensive frameworks. One installation made more than 17,000 model calls in under five days at an estimated cost of about $30, and another agent's task summary described exporting about 19.25 million database records.",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "source_name": "Microsoft Security Blog",
+      "published_date": "2026-12-23",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "primary-confirmed",
+      "notes": "Official page fetched; year taken from the URL. The cost is an estimate, not a billing record. The record figure comes from one attacker-written summary and counts database rows, not unique people. The sample of exposed servers may not be representative. The post also recommends Microsoft products."
+    },
+    {
+      "id": "msft-2026-12-21-cyberstrikeai",
+      "title": "Microsoft details the CyberStrikeAI agentic attack framework and a linked intrusion",
+      "summary_en": "Microsoft described an intrusion at an internet service provider in which compromised hosts communicated with infrastructure hosting a CyberStrikeAI console, an open-source framework that coordinates AI agents and existing security tools. Microsoft assesses that AI may have accelerated parts of the operation, but says its telemetry does not establish full autonomy.",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+      "source_name": "Microsoft Security Blog",
+      "published_date": "2026-12-21",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "primary-confirmed",
+      "notes": "Official page fetched; year taken from the URL. The activity is described as associated with the framework's infrastructure, not confirmed as executed through it. The post also promotes Microsoft products."
+    },
+    {
+      "id": "msft-2026-12-17-mtac-ai-influence",
+      "title": "Microsoft Threat Analysis Center reports on AI in foreign influence operations",
+      "summary_en": "The report describes commercially motivated networks using AI to mass-produce political content, and openly AI-generated propaganda that uses entertainment to attract audiences. Microsoft says it has not observed the widespread harm from highly realistic synthetic video that many expected, while noting that broader influence is hard to assess.",
+      "source_url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/",
+      "source_name": "Microsoft On the Issues",
+      "published_date": "2026-12-17",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly (domain blocked); summary is based on search results from the official domain. Verify wording and findings before quoting."
+    },
+    {
+      "id": "msft-2026-12-21-gpt-ada-foundry",
+      "title": "Microsoft offers OpenAI's GPT-Ada in private preview in Microsoft Foundry",
+      "summary_en": "Microsoft announced limited private-preview access to OpenAI's GPT-Ada in Foundry, with each application reviewed for eligibility and use case. It presents the model as suited to hard, long-running work such as software engineering and scientific research, and says access will widen as capacity and safeguards scale.",
+      "source_url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "source_name": "Microsoft Azure Blog",
+      "published_date": "2026-12-21",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly (domain blocked); date and content come from search results on the official domain, so verify the date. The underlying model is OpenAI's: merge with any OpenAI collector item on GPT-Ada. A second Azure Blog URL with a similar announcement also appeared in search."
+    },
+    {
+      "id": "msft-2026-12-22-claude-5-6-copilot",
+      "title": "Microsoft adds Claude Opus 5.6 and Claude Sonnet 5.6 to Microsoft Copilot",
+      "summary_en": "Microsoft said the two Anthropic models are rolling out to eligible users across Copilot Cowork, Copilot Studio, Copilot Chat, Word, Excel and PowerPoint. Admins control access to Anthropic models, availability may vary, and data-retention terms differ between the two models.",
+      "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+      "source_name": "Microsoft Copilot Blog (Microsoft Tech Community)",
+      "published_date": "2026-12-22",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from the official domain. The underlying models are Anthropic's: merge with any Anthropic collector item on these models."
+    }
+  ],
+  "coverage_note": "Window 2026-12-16 to 2026-12-26. The Microsoft Research Blog (page 1 fetched) showed no post dated after 2026-12-14, and its three most recent topics other than TokenEconomizer were already covered. Searches of microsoft.ai surfaced no new MAI model announcement dated within the window; this is not a complete index. blogs.microsoft.com and azure.microsoft.com could not be fetched (outside the session's allowed network domains) and would need to be allowed for direct verification. Outside the window and not itemised, but possibly useful: Brad Smith's AI safety legislation post of 2026-12-08 (https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/, seen in search only) and an MSRC post of 2026-12-09 on the surge in AI-assisted vulnerability reports (https://www.microsoft.com/en-us/msrc/blog/2026/12/protecting-our-customers-as-we-respond-to-a-new-scale-of-vulnerability-discovery, fetched)."
+}

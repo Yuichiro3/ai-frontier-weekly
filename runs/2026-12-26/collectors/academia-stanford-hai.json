@@ -1,0 +1,44 @@
+{
+  "collector": "academia-collector",
+  "target": "Stanford HAI",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "stanford-hai-2026-12-16-safety-evaluation-auditing-workshop",
+      "title": "Stanford HAI publishes workshop report on independent AI safety evaluation and auditing",
+      "summary_en": "A Stanford HAI report summarizes a closed-door early November workshop with 35 experts and concludes that independent AI safety evaluation and auditing is still immature and under-resourced compared with capability development. It recommends a shared taxonomy with clear roles, sustainable funding that combines industry and philanthropic money, and pilot accreditation built on existing oversight models.",
+      "source_url": "https://hai.stanford.edu/policy/building-credible-ai-safety-evaluation-and-auditing-workshop-summary-report",
+      "source_name": "Stanford HAI Policy Publications",
+      "published_date": "2026-12-16",
+      "category": "policy",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly (network block); based on search results from the official domain. Workshop summary (also tagged as a white paper), not peer-reviewed. Held under the Chatham House Rule, so views are not attributed to individual participants. Authors: Caroline Meinhardt, Elena Cryst, Tracy Navichoque, Drew Spence."
+    },
+    {
+      "id": "stanford-hai-2026-12-17-chatbot-user-survey",
+      "title": "Stanford survey: most US chatbot users report benefits, and many also report negative experiences",
+      "summary_en": "In a November 2026 survey of 1,853 current chatbot users, 83% said their use was positive overall, while about three quarters reported at least one negative experience. Among people who relied on chatbots for emotional support, 60% said it made them feel less isolated and 20% felt emotionally dependent.",
+      "source_url": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
+      "source_name": "Stanford HAI News",
+      "published_date": "2026-12-17",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from the official domain. Self-reported survey of current users only; peer-review status unknown. According to the search summary, it did not ask about serious conditions such as suicidal thoughts or psychosis, and cannot show whether chatbots add to or replace human contact. Lead author named as Rishi Bommasani; full author list not confirmed."
+    },
+    {
+      "id": "stanford-hai-2026-12-18-predictions-2027",
+      "title": "Stanford HAI experts publish predictions for AI in 2027",
+      "summary_en": "Stanford scholars forecast wider acceptance that AI affects early-career jobs, growing demand for independently funded safety auditors, more open models, and more protests against AI. They also expect more court rules on AI use in filings and pressure on Congress to respond to AI-enabled cyberattacks.",
+      "source_url": "https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts",
+      "source_name": "Stanford HAI News",
+      "published_date": "2026-12-18",
+      "category": "opinion",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from the official domain. These are individual experts' forecasts, not research findings. Several of those summarized here are attributed to James Landay; others to Riana Pfefferkorn (courts) and Diyi Yang (skills and human agency)."
+    }
+  ],
+  "coverage_note": "hai.stanford.edu could not be fetched (ENOTFOUND); it needs to be allowed in the session's network settings for pages to be read directly. All items rest on web search results, so dates and figures should be checked against the pages; search metadata gave inconsistent page ages. No new Stanford HAI peer-reviewed paper or preprint dated 2026-12-16 to 2026-12-26 was found, though the search was not exhaustive. Excluded as outside the window: AI and cybersecurity policy Q&A (2026-12-15, one day early, https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with), state court AI-drafting study (2026-11-19), 250,000-conversation human-AI collaboration study (2026-10-12), and the CooperBench coding-agent coverage (older work). Also excluded: the 2026 most-read recap (no new research) and previously covered items."
+}

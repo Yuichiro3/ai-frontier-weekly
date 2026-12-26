@@ -1,0 +1,20 @@
+{
+  "collector": "evaluator-collector",
+  "target": "UK AI Security Institute",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "aisi-2026-12-18-small-finetuned-lm-private-info-inference",
+      "title": "AISI researchers report that small fine-tuned language models can infer hidden personal information from conversations",
+      "summary_en": "A preprint with authors from AISI's Human Influence team reports two studies with over 24,000 participants on guessing personal details that a conversation partner was asked to reveal honestly or lie about. The authors report that fine-tuned open-weight models of 1-1.5 billion parameters outperformed human guessers, and that fine-tuned models from 7-8 billion parameters outperformed the five most recent flagship frontier models tested.",
+      "source_url": "https://arxiv.org/html/2612.31094",
+      "source_name": "arXiv preprint (UK AISI authors), listed on the AISI research page",
+      "published_date": "2026-12-18",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Neither the paper nor the AISI page was read directly; all details come from search-result summaries. The date is the one shown in search results for the AISI research page listing (https://www.aisi.gov.uk/research), not a date confirmed on arXiv. No dedicated AISI article URL was found, so the arXiv URL is used; it came from a search that also allowed arxiv.org. This is a preprint and no peer review is indicated. Overlap with earlier coverage: AISI's Dec 7 influence review already reported findings from this line of work, so treat this as the underlying paper's release, not a new result. That AISI blog (https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people) gives about 53% accuracy for human raters, about 57% for the most capable frontier models and about 74% for a fine-tuned 70B model. AISI's stated caveat there: the conversations were short and concerned simple personal details, and it says only that the capability might extend to other kinds of information."
+    }
+  ],
+  "coverage_note": "Only one in-window item (2026-12-16 to 2026-12-26) was identified, and it overlaps with the already-covered Dec 7 influence review. No new AISI model evaluation or blog post dated in the window was found. This does not prove that none was published: WebFetch to www.aisi.gov.uk failed (ENOTFOUND), so the blog and research listings could not be checked directly, and search results carried inconsistent date metadata. www.aisi.gov.uk needs to be allowed in the session's network settings for direct verification. The Dec 1, 2, 7, 8 and 10 items listed as already covered were skipped."
+}

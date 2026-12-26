@@ -1,0 +1,44 @@
+{
+  "collector": "academia-collector",
+  "target": "University of Tokyo / RIKEN AIP",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "utokyo-intmosaic-3d-memory-20261215",
+      "title": "University of Tokyo proposes stacking memory chips on their edges above AI processors (IntMOSAIC)",
+      "summary_en": "A University of Tokyo team led by Atsutake Kosuge described a 3D memory design that stands chips upright on an organic interposer, avoiding through-silicon vias and giving each chip its own path for heat. The team built a 48-die prototype with dummy silicon test chips, while its capacity (84 GB), bandwidth (3.1 TB/s) and energy figures come from simulation or analysis of a system with real memory. The energy per bit is estimated at less than half that of projected HBM4e.",
+      "source_url": "https://www.u-tokyo.ac.jp/focus/en/press/z0508_00483.html",
+      "source_name": "UTokyo FOCUS (The University of Tokyo press release)",
+      "published_date": "2026-12-15",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Background: dated one day before the 16-26 December window. Page not read directly; based on search results from the official domain. A Japanese release (original language: Japanese) is at https://www.t.u-tokyo.ac.jp/press/pr2026-12-15-001 and lists an accompanying IEDM 2026 conference paper; the paper itself was not checked. Performance figures are not measurements of a working memory system. This is AI hardware research."
+    },
+    {
+      "id": "riken-japan-scientist-ai-jam-session-20261207",
+      "title": "RIKEN reports on a hands-on event where scientists applied generative AI and AI agents to their own research",
+      "summary_en": "RIKEN reported on the JAPAN SCIENTIST AI JAM SESSION 2026, held on 27-29 October, where researchers tried generative AI, multimodal AI and AI agents on real research problems. The in-person sessions in Tokyo and Kobe drew a combined 144 attendances. RIKEN's AGIS programme organised the event with cooperation from AWS, Anthropic, Google, NVIDIA and OpenAI.",
+      "source_url": "https://www.riken.jp/pr/news/2026/20261207_1/index.html",
+      "source_name": "RIKEN News (お知らせ)",
+      "published_date": "2026-12-07",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Background: before the 16-26 December window. Original language: Japanese. Page not read directly; details come from search results on riken.jp. This is a RIKEN AGIS event report, not a RIKEN AIP item and not a research result."
+    },
+    {
+      "id": "riken-aip-sydney-joint-ai-workshop-20261205",
+      "title": "RIKEN AIP and the University of Sydney held a joint AI workshop alongside NeurIPS 2026",
+      "summary_en": "RIKEN AIP and the University of Sydney held a joint AI workshop on 5 December 2026, organised in connection with NeurIPS 2026. According to the event report, it included research presentations and discussion of future collaboration and support for junior researchers.",
+      "source_url": "https://aip.riken.jp/news/sydney-riken-aip-joint-ai-workshop/?lang=en",
+      "source_name": "RIKEN AIP News",
+      "published_date": "2026-12-15",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Background: before the 16-26 December window, and of low news value. Page not read directly. 5 December is the event date; the 15 December posting date comes from a search summary and should be checked. The event listing appears to give the venue as online, while the report places it at the University of Sydney."
+    }
+  ],
+  "coverage_note": "No AI research announcement dated 16-26 December 2026 was found for the University of Tokyo or RIKEN AIP in English or Japanese searches. This does not show that none was published: aip.riken.jp could not be fetched (ENOTFOUND, outside the session's allowed network domains), so no page was read directly and all items rest on search results. To check the site directly, aip.riken.jp needs to be allowed in the session's network settings. All three items are background from 5-15 December. Left out: (1) RIKEN AIP's announcement of 81 NeurIPS 2026 papers (https://aip.riken.jp/news/neurips2026/), because its posting date is unknown and search metadata suggests it is older than the window; (2) a claimed 9 December University of Tokyo programme on generative AI risk assessment and a claimed 10 December release on a language model that predicts individual decision-making, both seen only in search summaries and not confirmed by follow-up searches; (3) arXiv preprints, as none found was confirmed as dated in the window and linked from an institution page."
+}

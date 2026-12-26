@@ -1,0 +1,68 @@
+{
+  "collector": "evaluator-collector",
+  "target": "Epoch AI",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "epoch-2026-distillation-evidence",
+      "title": "Epoch AI finds output similarities between some non-US models and US models",
+      "summary_en": "Epoch AI compared writing patterns across 131 models in four task areas to look for signs of distillation (training one model on another's outputs). Moonshot's Kimi K3 and Z.ai's GLM-5.3 wrote most like Anthropic's Claude Fable 5, and MiniMax M3.1 Flash most resembled OpenAI's GPT-5.6 models. Results for other developers were mixed, and ByteDance models showed no marked resemblance to other labs.",
+      "source_url": "https://epoch.ai/publications/evidence-of-distillation",
+      "source_name": "Epoch AI Publications",
+      "published_date": "2026-12-18",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly (WebFetch blocked); based on search results from epoch.ai. The date comes from a search summary and should be checked. Epoch's caveats: similarity does not prove that one model was trained on another or show how much capability was transferred; direction is inferred from release dates; writing similarity does not necessarily mean similar capabilities; there was no access to model architectures or training data. Do not report this as confirmed distillation."
+    },
+    {
+      "id": "epoch-2026-laptop-open-models-lag",
+      "title": "Laptop-sized open models match the frontier about 11 months later",
+      "summary_en": "Epoch AI reports that since January 2024, the best open-weight models under 40 billion parameters, small enough for a 48GB MacBook Pro, reached frontier capability levels after 11.2 months on average, measured by the Epoch Capabilities Index (ECI). The gap widened from 6.3 months in January 2024 to 16.2 months in December 2026. It varies by benchmark, from about 6.4 months on Terminal-Bench 4.1 to 28.5 months on SimpleQA Verified.",
+      "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source_name": "Epoch AI Data Insights",
+      "published_date": "2026-12-22",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from epoch.ai. The 90% confidence interval for the average lag is 9.8 to 12.2 months. Excluding limited-access models from the frontier set gives 11.1 months. Epoch's earlier consumer-GPU insight reported a 6-12 month lag using a different method, so the two figures are not directly comparable and this is not clearly a contradiction."
+    },
+    {
+      "id": "epoch-2026-rubin-compute-buildout",
+      "title": "Epoch AI estimates about 200,000 Nvidia Rubin GPUs sold in the first quarter on sale",
+      "summary_en": "Epoch AI estimates that Nvidia sold about 200,000 Rubin GPUs, worth almost 1.8 million H100-equivalents, in the quarter through October 2026. It expects Rubin to raise Nvidia's quarterly compute shipments more than threefold over the next year if performance matches specifications. Some benchmarks suggest Rubin falls short of its on-paper advantage over the GB300, in which case growth could be closer to twofold.",
+      "source_url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
+      "source_name": "Epoch AI",
+      "published_date": "2026-12-23",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from epoch.ai. Unit numbers are Epoch's estimates derived from revenue, not Nvidia disclosures. The growth figures are projections. Epoch notes that early training benchmarks may understate Rubin's eventual performance because software improves over time."
+    },
+    {
+      "id": "epoch-2026-gpt-ada-eci",
+      "title": "GPT-Ada ranks first on the Epoch Capabilities Index, narrowly ahead of Claude Opus 5.6",
+      "summary_en": "Epoch AI's model pages give OpenAI's GPT-Ada an ECI score of 177, first of 276 tracked models. Anthropic's Claude Opus 5.6 scores 175, tied with GPT-6.3 Astra for second. Epoch lists both GPT-Ada and Claude Opus 5.6 as released on December 21, 2026.",
+      "source_url": "https://epoch.ai/models/gpt-ada",
+      "source_name": "Epoch AI Models Database",
+      "published_date": "unknown",
+      "category": "model-release",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly. It is a live-updated page with no confirmed publication date; December 21, 2026 is the model release date Epoch lists. GPT-Ada's interval in Epoch's ECI data is about 172.6 to 182.7, which includes Opus 5.6's score, so the two-point lead may not be a clear separation. This updates the previously covered GPT-6.3 Astra ECI standing. Related pages: https://epoch.ai/models/claude-opus-5-6 and https://epoch.ai/data/eci_scores.csv. A FrontierMath Erdos figure of 37% for GPT-Ada appeared in one search summary but could not be confirmed, so it is left out."
+    },
+    {
+      "id": "epoch-2026-midterms-ai-use",
+      "title": "Survey: 11% of US adults used an AI chatbot for 2026 midterm information",
+      "summary_en": "Epoch AI published a survey of 2,114 US adults, fielded November 20-27, 2026, on AI use around the midterm elections. About 11% said they used an AI chatbot for midterm information, compared with 43% for social media and 33% for search engines. Roughly half of voters who used AI for midterm research said it probably or definitely changed how they voted.",
+      "source_url": "https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms",
+      "source_name": "Epoch AI Publications",
+      "published_date": "2026-12-23",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from epoch.ai. Caveats: respondents were not randomly selected, results are weighted, and answers are self-reported weeks after the election, so recall error is possible. The effect on votes is respondents' own perception, not a proven causal effect. A broader question found 27% used AI for at least one of eight midterm topics; wording differences may explain the gap with the 11% figure."
+    }
+  ],
+  "coverage_note": "WebFetch could not reach epoch.ai (ENOTFOUND, network allowlist), so all items rest on search results restricted to epoch.ai and none was read directly. Allow epoch.ai in the session's network settings to verify dates and figures before publication. Previously covered topics were skipped. The search may not have found every Epoch AI publication from 2026-12-16 to 2026-12-26."
+}

@@ -1,0 +1,44 @@
+{
+  "collector": "industry-leader-collector",
+  "target": "Meta AI",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "meta-muse-image-2-video-2-2026-12-16",
+      "title": "Meta introduces Muse Image 2 and Muse Video 2",
+      "summary_en": "Meta announced Muse Image 2 and Muse Video 2, which it describes as its most capable models for creating and editing images and video. According to the company, the video model can produce clips of up to 30 seconds with synchronized audio and can extend existing clips. Meta says developers can use the models through the Meta Model API and Muse Code, and related features also reach its consumer apps.",
+      "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "source_name": "Meta Newsroom",
+      "published_date": "2026-12-16",
+      "category": "model-release",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from about.fb.com. The ai.meta.com homepage search result also shows these features dated 2026-12-16. One result indicated the page was updated on 2026-12-17. Capability claims are Meta's own; no independent evaluation or technical paper was found in these searches."
+    },
+    {
+      "id": "meta-muse-network-2026-12-21",
+      "title": "Meta introduces Muse Network to connect users' Muse agents",
+      "summary_en": "Meta announced Muse Network, which links a user's Muse personal agent with the agents of trusted contacts so that they can coordinate tasks. The company also says spaces can be shared with other people and that Muse Network will come to WhatsApp.",
+      "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "source_name": "Meta Newsroom",
+      "published_date": "2026-12-21",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from about.fb.com. Availability by country, and privacy or safety controls for agent-to-agent sharing, were not visible in the results."
+    },
+    {
+      "id": "meta-muse-charm-2026-12",
+      "title": "Meta offers Muse Charm, a dedicated device for its Muse agent",
+      "summary_en": "Meta announced Muse Charm, a pocket-sized device with a 2-inch screen, cameras and 5G connectivity for talking to the Muse agent. It costs $299 in a limited first run, is sold to people aged 18 and over in the US, and requires a paid plan after the first 12 months.",
+      "source_url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+      "source_name": "Meta Newsroom",
+      "published_date": "unknown",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from about.fb.com. Search results gave conflicting dates (December 3, 18 and 21), so it is not confirmed that the announcement falls inside the collection window. Verify the date before using this item."
+    }
+  ],
+  "coverage_note": "The ai.meta.com blog could not be fetched (host blocked by the network allowlist), and no other direct fetch was attempted. All items come from searches restricted to official Meta domains, so coverage may be incomplete. No new Meta FAIR paper, open-source release or AI safety publication dated 2026-12-16 to 2026-12-26 was found in these searches. Skipped: the Muse EU launch and 2026 year-in-review (already covered), and no new development was sought or reported on the Muse Ember 1.1 rumor. Not included: Muse availability in India (post dated about 2026-12-15, just before the window); Muse for Small Business in Australia (date unclear); and a December newsroom post on sextortion enforcement (exact date not confirmed, and not primarily an AI research or product item)."
+}

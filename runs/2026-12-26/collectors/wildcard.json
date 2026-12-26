@@ -1,0 +1,44 @@
+{
+  "collector": "wildcard-collector",
+  "target": "wildcard",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "mollick-ye-olde-transformer-brass-2026-12",
+      "title": "A tiny transformer is redesigned as a machine of rods, cords and brass tablets",
+      "summary_en": "Wharton's Ethan Mollick released 'Ye Olde Transformer', a working language model expressed as a mechanical design with one layer, one attention head, a 24-word vocabulary and 732 learned adjustments, designed and filmed with Claude. Asked whether the tea is hot, it replies that it is a great question and that the tea is hot. The machine was modelled and filmed but never built, and friction, weight and wear are not simulated.",
+      "source_url": "https://github.com/emollick/yeoldetransformer",
+      "source_name": "Ethan Mollick, GitHub repository",
+      "published_date": "2026-12-21",
+      "category": "research",
+      "tone": "playful",
+      "confidence": "primary-confirmed",
+      "notes": "Repository README was fetched directly. The date is that of Mollick's post 'Machines I Built in My Sleep' (https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep), taken from search results and not read directly; the README itself gives no date, and the author's repository list shows an update on 2026-12-22. Physical feasibility is untested. Same author as the O*NET item."
+    },
+    {
+      "id": "mollick-onet-ai-graders-2026-12",
+      "title": "AI agents attempted 10,643 job-task assignments, and the verdict depended on who graded them",
+      "summary_en": "In Ethan Mollick's simulation, Claude Opus 5.6 agents did invented assignments based on O*NET job tasks, and Claude graders judged that 52% of everyday and 11% of demanding ones needed no further human work. Judges from other companies gave 45% on a sample of everyday work, while the strictest, neutral judge gave 33% on 70 everyday assignments and none of 60 demanding ones. The repository says no person checked the work or the grades and that the numbers probably flatter the AI.",
+      "source_url": "https://github.com/emollick/onet-tasks",
+      "source_name": "Ethan Mollick, GitHub repository",
+      "published_date": "2026-12-21",
+      "category": "research",
+      "tone": "contrarian",
+      "confidence": "primary-confirmed",
+      "notes": "Repository page was fetched directly; not peer reviewed. The date is that of the accompanying One Useful Thing post, from search results; the repository shows an update on 2026-12-22. Outside and neutral judges saw smaller samples than the main graders. The 'contrarian' tone refers to the gap between graders, not to a position Mollick argues. Reassign if another collector covers this study."
+    },
+    {
+      "id": "marcus-claude-watch-teardown-2026-12",
+      "title": "Gary Marcus asks readers to find the physics errors in a viral Claude-made watch teardown",
+      "summary_en": "On his newsletter, Gary Marcus discussed a popular Claude-generated animation that takes apart a double-sided watch, shared by Anthropic President Daniela Amodei. He invited readers to spot the physical errors that commenters had noticed, presenting it as an example of how a polished visual can still get mechanics wrong.",
+      "source_url": "https://garymarcus.substack.com/p/watch-the-watch",
+      "source_name": "Gary Marcus, Marcus on AI (Substack)",
+      "published_date": "2026-12-24",
+      "category": "opinion",
+      "tone": "contrarian",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly (domain blocked); summary and date come from search results, partly via third-party summaries. The specific errors were not verified, and no response from Anthropic was found. Verify the framing before publication."
+    }
+  ],
+  "coverage_note": "news.ycombinator.com and garymarcus.substack.com are blocked by the session's network allowlist and would need to be allowed in its network settings to be read directly; Hacker News was therefore not scanned directly, and searches surfaced no usable in-window Hacker News item. github.com was reachable. Two of the three items are by the same author (Ethan Mollick), so source diversity is limited; if only one is wanted, keep the brass transformer. Posts by Armin Ronacher (2026-12-12 and 12-13) and several by Sean Goedecke fell before the window or were not suitable. Simon Willison was left out as requested."
+}
