@@ -1,0 +1,32 @@
+{
+  "collector": "academia-collector",
+  "target": "MIT CSAIL",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "csail-2026-12-17-lars-memory-efficient-finetuning",
+      "title": "MIT CSAIL and Harvard researchers propose LARS to cut memory use when fine-tuning language models on small devices",
+      "summary_en": "MIT News reports that LARS reduces the memory needed for fine-tuning by compressing the intermediate activations a model stores during training, rather than only limiting how many parameters are updated. In a Raspberry Pi 5 test at a 128,000-token context length, it saved 9 percent more memory than the standard LoRA method. It was slightly less accurate than LoRA.",
+      "source_url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "source_name": "MIT News",
+      "published_date": "2026-12-17",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Based on search results from news.mit.edu; the page was not read directly. MIT News says the paper was presented at the Asia-Pacific Chapter of the ACL conference in November. A related arXiv preprint, 'Activation-Efficient Fine-Tuning via Sequence-Compressed Low-Rank Subspaces' (https://arxiv.org/abs/2604.22783), appears to describe the same method [preprint version, not itself peer-reviewed]. It was found by search, its link from an MIT page was not checked, and its reported memory savings differ between versions, so those figures are not used here."
+    },
+    {
+      "id": "csail-2026-12-09-antidepressant-detection-from-breathing",
+      "title": "MIT CSAIL model detects antidepressant use from breathing during sleep",
+      "summary_en": "An AI model from Dina Katabi's group infers antidepressant use from sleep breathing, which a contactless radio sensor can capture. MIT News reports that it distinguished nights with and without use about 84 percent of the time, and 87 percent on a dataset not seen in training. The researchers suggest it could help clinicians notice when a patient stops taking medication.",
+      "source_url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "source_name": "MIT News",
+      "published_date": "2026-12-09",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Background: published before the 2026-12-16 window. Based on search results from news.mit.edu; the page was not read directly. A search summary says the paper appeared in Nature Biomedical Engineering on 2026-12-01; the journal page was not checked. The 84 percent figure is a paired comparison (picking which of two nights involved antidepressant use), not overall diagnostic accuracy."
+    }
+  ],
+  "coverage_note": "Thin week. Only one CSAIL technical item dated within 2026-12-16 to 2026-12-26 was found (LARS), plus one background item from 2026-12-09. www.csail.mit.edu could not be fetched (blocked), and no pages were read directly, so coverage relies on WebSearch and may be incomplete. The 'Workspace Models' robot memory story from CSAIL and Carnegie Mellon (https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201, dated 2026-12-01) was left out because it predates the 2026-12-05 background cutoff. An MIT News story about a CSAIL EEG-based health screening model appeared in search results without a reliable date or URL and was omitted. No December 2026 CSAIL-affiliated arXiv preprint on AI agent safety or evaluation was found in a limited search."
+}

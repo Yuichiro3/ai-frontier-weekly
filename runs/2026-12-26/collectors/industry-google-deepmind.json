@@ -1,0 +1,56 @@
+{
+  "collector": "industry-leader-collector",
+  "target": "Google DeepMind",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "gdm-2026-12-18-gemini-helium",
+      "title": "Google introduces Gemini Helium and later adds a cybersecurity version",
+      "summary_en": "Google launched Gemini Helium, a model for high-volume work and parallel subagents, priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1-million-token context window. The company reports that it scores higher than Gemini Hydrogen on the Artificial Analysis Intelligence Index v5.1 (55 versus 50 at xhigh thinking). A December 23 update to the post added a cybersecurity version for approved Fairwind Program accounts.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_name": "Google Official Blog (The Keyword)",
+      "published_date": "2026-12-18",
+      "category": "model-release",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from official domains. The India edition of the post shows December 19. Benchmark figures are as reported by Google and were not independently checked."
+    },
+    {
+      "id": "gdm-2026-12-16-gemini-titanium",
+      "title": "Google announces Gemini Titanium, a restricted-access cyber defense model",
+      "summary_en": "Google introduced Gemini Titanium, a model for finding, patching and red-teaming software vulnerabilities, available only to approved partners in a new Fairwind Beacon tier. Google says that in Chrome team testing with its CodeMender agent, it found five times more verified vulnerabilities than competing models in its class.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source_name": "Google Official Blog (The Keyword)",
+      "published_date": "2026-12-16",
+      "category": "model-release",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from the official domain. Performance claims come from Google and its partners and are not independently verified."
+    },
+    {
+      "id": "gdm-2026-12-21-agent-security-oversight",
+      "title": "Google DeepMind reports on a real-time security oversight agent for AI agents",
+      "summary_en": "Google DeepMind published an early assessment of a built-in agent that checks an AI agent's actions before they run, with a companion white paper. It reports that in Gray Swan AI testing on an agent using Gemini 3.8 Flash, adding it to existing safeguards cut successful prompt injections nearly threefold. It also says nearly 99% of actions in Google's live internal workflows passed without interruption.",
+      "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source_name": "Google DeepMind Blog",
+      "published_date": "2026-12-21",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly. Search results disagree between December 21 and December 22; check the date on the page. Companion white paper: https://deepmind.google/documents/63/SecurityOversightAgent.pdf. The paper focuses on coding agents and, per the search summary, reports adaptive attack success falling from 18.2% to 10.2% over up to 10 attempts. Companion post: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/."
+    },
+    {
+      "id": "gdm-2026-12-18-year-in-review",
+      "title": "Google publishes its 2026 research year in review",
+      "summary_en": "James Manyika, Koray Kavukcuoglu and Demis Hassabis published a review of Google's 2026 research, framed around the agentic era. It covers Gemini models, the Genie 4 world model, new TPU chips, quantum computing, and science and health work, including a multi-agent system called Cogentic for research-level proofs.",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source_name": "Google Official Blog (The Keyword)",
+      "published_date": "2026-12-18",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly. The date comes from a search result citing the Demis Hassabis author page (https://blog.google/authors/demis-hassabis/). This is a retrospective, so most of its contents are not new this week."
+    }
+  ],
+  "coverage_note": "Collection window: 2026-12-16 to 2026-12-26. WebFetch could not reach deepmind.google (ENOTFOUND), so no page was read directly; deepmind.google would need to be allowed in the session's network settings for direct confirmation, and blog.google was not tried. All items come from searches limited to deepmind.google and blog.google, so coverage may be incomplete. Left out: a Gemini Live 1 model card dated 2026-12-16 (https://deepmind.google/models/model-cards/gemini-live-1/), seen only in brief search results; an undated post, 'How Google got Gemini back to the frontier' (https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/); and pre-window releases such as AlphaFold Kinome (2026-12-10), an AI in science paper (2026-12-15) and Gemini Decision 2 (2026-12-15). CellGemma and the Antigravity citation verification work were skipped as already covered."
+}

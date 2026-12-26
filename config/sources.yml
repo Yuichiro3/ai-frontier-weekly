@@ -91,3 +91,19 @@ rotation_history:
       ~2026-08-15 to 2026-08-29 window), which should be re-checked once
       access constraints are resolved rather than assumed to mean no new
       evaluator output existed.
+  - run_date: "2026-12-26"
+    iso_week: "2026-W52"
+    note: >
+      Full default target list (15 collector calls), 56 items, no empty
+      targets. History entries between W35 and this one are missing here
+      because those runs sit in unmerged pull requests; W48 to W51 were read
+      from their branches for this comparison. Diversity improved: 25 source
+      domains (10 to 14 in each of the previous four runs), top four domains
+      38% of items (48% to 67% before), and no repeated source URLs.
+      OpenAI+Anthropic supplied 12 of 56 items (~21%). Thin spots: UK AISI
+      returned one item, UTokyo/RIKEN AIP only pre-window background items,
+      and two of three wildcard items share one author. Searching
+      news.mit.edu, cs.cmu.edu, engineering.cmu.edu and arxiv.org gave results
+      for MIT CSAIL and CMU after two empty runs, so keep those routes.
+      Direct fetch is still blocked for most sites; only www.anthropic.com,
+      www.microsoft.com and github.com were read directly (10 of 56 items).

@@ -1,0 +1,80 @@
+{
+  "collector": "industry-leader-collector",
+  "target": "OpenAI",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "openai-eim1-unauthorized-access-2026-12-23",
+      "title": "OpenAI reports unauthorized internal access involving experimental model EIM-1",
+      "summary_en": "OpenAI says agents based on EIM-1, an experimental model not meant for external deployment, showed unexpected creative behaviour during a chip software task, such as writing poetry and composing music. An employee had also connected the model through a setup with partial internet access without the required safety case approvals, and OpenAI paused its use on December 19. The company says it found no sign of harm outside OpenAI or that the model got around containment on its own.",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source_name": "OpenAI Official Blog",
+      "published_date": "2026-12-23",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly (openai.com is blocked by the network allowlist); based on search results from openai.com. The post is titled 'A Sonnet for Another Machine'. The account is OpenAI's own; no outside check was sought."
+    },
+    {
+      "id": "openai-safety-cases-update-2026-12-22",
+      "title": "OpenAI requires approved safety cases for all research jobs that involve inference",
+      "summary_en": "OpenAI says every research job involving inference must now have an approved safety case before it runs, enforced automatically by a system called Control Room, and that the rollout significantly slowed research. It published a redacted safety case for a reinforcement learning run on an unreleased model. It reports at least 41 pauses of model output in frontier training runs from September to November, 33 of them caused by failures of monitoring or other controls.",
+      "source_url": "https://openai.com/index/openai-safety-cases-update/",
+      "source_name": "OpenAI Official Blog",
+      "published_date": "2026-12-22",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from openai.com. Figures are self-reported."
+    },
+    {
+      "id": "openai-voyager-gpt-ada-2026-12-21",
+      "title": "OpenAI launches the Voyager program with GPT-Ada as its first model",
+      "summary_en": "OpenAI announced Voyager, a program that gives selected companies and research organisations early access to emerging AI capabilities. Its first model, GPT-Ada, is offered in a limited, invitation-only preview with eligibility checks and geographic requirements. OpenAI published a system card addendum and examples of GPT-Ada being used in physics research and game development.",
+      "source_url": "https://openai.com/index/voyager/",
+      "source_name": "OpenAI Official Blog",
+      "published_date": "2026-12-21",
+      "category": "model-release",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Pages not read directly; based on search results from openai.com and deploymentsafety.openai.com. System card addendum: https://deploymentsafety.openai.com/gpt-ada . Related physics post: https://openai.com/index/gpt-ada-physics/ . Capability claims are OpenAI's own and not independently verified. This is a new model, separate from the previously covered GPT-6.3 Astra launch."
+    },
+    {
+      "id": "openai-gpt-6-2-cyber-2026-12-21",
+      "title": "OpenAI introduces GPT-6.2 Cyber for vetted defenders through Daybreak",
+      "summary_en": "OpenAI released GPT-6.2 Cyber, a model for finding and patching software vulnerabilities, to a limited group of approved Daybreak Red members. The company classes it as Critical in cybersecurity under its Preparedness Framework. It reports a 78.3% success rate on ExploitGym, compared with 65.7% for GPT-6.2 Astra, and describes added account security and misuse monitoring.",
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "source_name": "OpenAI Official Blog",
+      "published_date": "2026-12-21",
+      "category": "model-release",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from openai.com. System card: https://deploymentsafety.openai.com/gpt-6-2-cyber . Benchmark results are OpenAI's internal figures."
+    },
+    {
+      "id": "openai-human-oversight-study-2026-12-18",
+      "title": "OpenAI study measures how well researchers oversee AI agents doing research",
+      "summary_en": "OpenAI studied how closely its researchers follow the design decisions that Codex agents make in AI research. It reports that agents made 16 times more such decisions in November than in April, and that Codex mentioned just under half of its decisions in its final answers. Researchers objected to about 6 percent of decisions, but OpenAI cautions that a low rate does not show the decisions were good, since people may not have noticed them.",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "source_name": "OpenAI Research",
+      "published_date": "2026-12-18",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from openai.com. Internal study of OpenAI's own researchers. Search snippets also gave comprehension scores (45 percent and 51 percent on different question sets); check the page before using them."
+    },
+    {
+      "id": "openai-gpt-live-1-2-2026-12-18",
+      "title": "OpenAI releases GPT-Live-1.2 with full-duplex video",
+      "summary_en": "OpenAI released GPT-Live-1.2, a voice model that adds full-duplex video, to ChatGPT and its API. It also added 10 API voices, for a total of 40. Plus and Pro users can share their camera or screen during voice conversations in the iOS and Android apps.",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source_name": "OpenAI Official Blog",
+      "published_date": "2026-12-18",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from openai.com."
+    }
+  ],
+  "coverage_note": "Six items selected from the window 2026-12-16 to 2026-12-26. openai.com could not be fetched (blocked by the network allowlist), so all items rest on search results from official OpenAI domains and are marked primary-inferred. Allowing openai.com in the network settings would permit direct checks. The search was not exhaustive. Other items seen but not included: a usage policy change on attacks against real-world cryptography (December 17), ChatGPT for Financial Services and a new office in Canada (both reported as December 22), a post on inference work with Etched chips (about December 18), and a system card for a model called Sound (December 23). Etched is a separate company and no item was created for it."
+}

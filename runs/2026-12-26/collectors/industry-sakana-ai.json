@@ -1,0 +1,56 @@
+{
+  "collector": "industry-leader-collector",
+  "target": "Sakana AI",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "sakana-nii-llm-jp-fugu-agreement-2026-12",
+      "title": "National Institute of Informatics and Sakana AI sign agreement to combine LLM-jp models with Sakana Fugu",
+      "summary_en": "Japan's National Institute of Informatics (NII) and Sakana AI agreed to develop an AI system that builds NII's LLM-jp models into Sakana Fugu, Sakana's multi-model orchestration system. The work covers connection technology, task analysis and model improvement, and a secure system design for sensitive data. A trial service for university and research-institute researchers is planned for 2027.",
+      "source_url": "https://sakana.ai/nii-press-release/",
+      "source_name": "Sakana AI Official Blog",
+      "published_date": "2026-12-25",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; details come from search results on the official domain. NII's own release on the same agreement: https://www.nii.ac.jp/news/release/2026/1225-1.html (also not read directly)."
+    },
+    {
+      "id": "sakana-nedo-physical-ai-selection-2026-12",
+      "title": "Sakana AI selected for a METI/NEDO program on AI model development for physical AI",
+      "summary_en": "Sakana AI says it was selected under a METI/NEDO post-5G R&D program to work on accelerating AI model development for physical AI. It plans to pre-train both a language model designed for agent use and a world model that learns physical behaviour from real-world data, linked to its Sakana Sawara model series. It says it will publish evaluation methods and benchmarks, for example in papers.",
+      "source_url": "https://sakana.ai/nedo-sawara/",
+      "source_name": "Sakana AI Official Blog",
+      "published_date": "unknown",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly. One search summary dated it 2026-12-25, but follow-up searches could not confirm that date, so it may or may not fall inside the window. Verify the date before use. No funding amount or project period was seen. No matching NEDO announcement was confirmed."
+    },
+    {
+      "id": "sakana-longtail-tts-release-2026-12",
+      "title": "Sakana AI releases Japanese text-to-speech model weights and a reading benchmark",
+      "summary_en": "Sakana AI released LongTail-TTS, a Japanese text-to-speech model aimed at reading written words that rarely appear in speech, together with the SpeechFreq-Yomi pronunciation benchmark. The company reports that adding synthetic speech made from ruby-annotated text raised accuracy on words unseen in its transcript sample from 50.0% to 92.0%. The model is built on Qwen3-TTS 1.7B and its weights carry a non-commercial licence.",
+      "source_url": "https://pub.sakana.ai/j-tts/",
+      "source_name": "Sakana AI Research Publication",
+      "published_date": "unknown",
+      "category": "model-release",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly. Search results show December 2026 but no exact day, so it may predate the 2026-12-16 window start. Results report arXiv 2611.37197 (paper not read). Model card: https://huggingface.co/SakanaAI/longtail-tts. Accuracy figures are self-reported. Listed parameter counts differ between sources."
+    },
+    {
+      "id": "sakana-dena-marlin-case-2026-12-23",
+      "title": "Sakana AI publishes interview on DeNA's use of Sakana Marlin",
+      "summary_en": "Sakana AI published a customer interview about DeNA's adoption of Sakana Marlin, its deep-research product. DeNA representatives cite consistent output quality and clear pricing, and about 70 people were using it for work such as new-business checks, early investment assessment and overseas regulation research. The article says the effect on decisions has not been measured quantitatively.",
+      "source_url": "https://sakana.ai/dena-marlin/",
+      "source_name": "Sakana AI Official Blog",
+      "published_date": "2026-12-23",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly. Vendor-published customer story; interview dated 2026-12-14. User count is as of the interview."
+    }
+  ],
+  "coverage_note": "sakana.ai could not be fetched (host did not resolve, likely outside the session's network allowlist; sakana.ai needs to be allowed there for direct reading). All items rest on web search results limited to official or primary domains. Two items have unknown exact dates and need checking. Left out as outside the 2026-12-16 to 2026-12-26 window: Sakana Code and Fugu Max v2 (2026-12-15, one day early; https://sakana.ai/sakana-code-release/), the Hitachi alliance (2026-12-11), AutoSim (2026-12-09) and the Sakana AI app (2026-12-02). Consider the 12-15 release if the previous run did not cover it. The Sakana Startup Program with Antler was skipped as already covered."
+}

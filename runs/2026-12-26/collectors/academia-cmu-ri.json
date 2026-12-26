@@ -1,0 +1,44 @@
+{
+  "collector": "academia-collector",
+  "target": "Carnegie Mellon University - Robotics Institute",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "cmu-2026-12-22-legged-robots-factory-digital-twins",
+      "title": "CMU lab uses legged robots to map factory spaces and build labelled digital twins",
+      "summary_en": "CMU's College of Engineering reports that Kenji Shimada's lab built a framework that lets four-legged robots explore a space, create a digital twin and identify the equipment in it. In simulated office, warehouse and factory settings, it reportedly took up to 39% less time than existing exploration methods. In a real machine shop on campus, the robot identified and reconstructed five machines in about three and a half minutes.",
+      "source_url": "https://engineering.cmu.edu/news-events/news/2026/12/22-smarter-factory-floors.html",
+      "source_name": "Carnegie Mellon University College of Engineering News",
+      "published_date": "2026-12-22",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from the official CMU domain. This is a College of Engineering release, not a Robotics Institute one, and the lab's RI affiliation for this work was not confirmed (unknown). The underlying paper was not located, so its peer-review status is unknown."
+    },
+    {
+      "id": "cmu-2026-12-18-darpa-surgical-competition-team",
+      "title": "CMU-led team selected to compete in the DARPA Surgical Competition",
+      "summary_en": "Altus Dexterity, a team led by Robotics Institute professor Nancy Pollard, is one of 10 teams selected for the DARPA Surgical Competition. The team plans to use two robotic arms with hands designed for surgical tasks, guided by cameras, aiming for autonomy with teleoperation as a fallback. The competition offers $3.5 million in prize money.",
+      "source_url": "https://www.cs.cmu.edu/news/2026/darpa-surgical-competition",
+      "source_name": "Carnegie Mellon University School of Computer Science News",
+      "published_date": "2026-12-18",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Page not read directly; based on search results from the official CMU domain, and the date comes from a search summary, so verify it before merging. This announces a planned project with no research results yet. The team also includes members from outside CMU."
+    },
+    {
+      "id": "arxiv-2612-28126-acoustic-video-manipulation",
+      "title": "Preprint adds sound localization to camera images to help robots with hidden contact",
+      "summary_en": "The authors use a low-cost microphone array to locate contact sounds on a robot camera's image, which they call 'Acoustic Video'. Across five contact-rich real-robot tasks, they report an average 21.0% gain in task success rate over a vision-only baseline. They note limitations, including difficulty with distracting harmonic sounds such as speech or music.",
+      "source_url": "https://arxiv.org/abs/2612.28126",
+      "source_name": "arXiv",
+      "published_date": "2026-12-17",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "[preprint, not yet peer-reviewed] Page not read directly; based on search results from arxiv.org. Search results indicate CMU and UC Berkeley authorship and a cs.cmu.edu contact email, but a Robotics Institute affiliation was not confirmed (unknown). No link to this preprint from a CMU site was found."
+    }
+  ],
+  "coverage_note": "The target page (https://www.ri.cmu.edu/category/news) could not be fetched: www.ri.cmu.edu is outside the session's allowed network domains and would need to be allowed in the network settings. Items come from web search only, and no official page was read directly. No Robotics Institute news-page item dated 2026-12-16 to 2026-12-26 surfaced; this may reflect search-index lag rather than a lack of publications. Of the three items, only the DARPA item has a confirmed Robotics Institute link (through its team leader); the other two are CMU work with unconfirmed RI affiliation, so the Orchestrator may choose to drop them or label them as CMU-wide. No background items from 2026-12-05 to 2026-12-15 with a confirmed RI link were found."
+}

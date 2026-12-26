@@ -1,0 +1,56 @@
+{
+  "collector": "academia-collector",
+  "target": "The Alan Turing Institute",
+  "run_date": "2026-12-26",
+  "items": [
+    {
+      "id": "turing-fastnet-v2-wavelet-loss-2026-12",
+      "title": "Alan Turing Institute and Met Office describe FastNet 2.0 machine-learning weather model",
+      "summary_en": "A technical paper presents FastNet 2.0, a global model producing deterministic 10-day forecasts at about 31 km resolution, with a wavelet-based training loss intended to keep finer atmospheric detail. The authors report roughly 13% lower average RMSE (a standard error measure) than the Met Office's operational global model, checked against ERA5 reanalysis data, but weaker RMSE for surface winds at short lead times.",
+      "source_url": "https://arxiv.org/abs/2612.26768",
+      "source_name": "arXiv (Alan Turing Institute and Met Office authors)",
+      "published_date": "2026-12-16",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "[preprint, not yet peer-reviewed] Not read directly; details come from search results for arXiv. The date is the v1 header date as reported by search. The Turing homepage appears to list a related news story dated 2026-12-17 ('New training method helps AI forecasts retain finer weather detail across different scales'), but the article URL was not found, search date metadata was inconsistent, and it was not confirmed that the Institute's site links to this preprint. Performance figures are the authors' own."
+    },
+    {
+      "id": "turing-ethics-ai-intelligence-analysis-part1-2026-12",
+      "title": "Turing paper sets out ethical challenges of AI-enhanced intelligence analysis",
+      "summary_en": "The first part of a study brings together existing Turing research on the ethical risks of using AI to support defence intelligence analysis. Concerns include how much analysts should trust the systems, bias, weaker human oversight, loss of analyst skills and invasive data collection; a follow-up is expected to address solutions.",
+      "source_url": "https://www.turing.ac.uk/sites/default/files/2026-12/ethics_of_ai_enhanced_intelligence_analysis_part_1_challenges.pdf",
+      "source_name": "The Alan Turing Institute (position paper)",
+      "published_date": "unknown",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Not read directly; based on search results for the official domain. The document is labelled December 2026, but no exact day was found, so it may fall outside the 16-26 December window. The work was reportedly carried out between April and August 2026. Search results name Anna Knack as an author, with co-authors. Peer review status not stated."
+    },
+    {
+      "id": "cetas-commentary-beyond-predeployment-access-2026-12",
+      "title": "CETaS commentary addresses frontier AI safety beyond pre-deployment access",
+      "summary_en": "Ardi Janjeva and Andrew Strait are listed as authors of a commentary titled 'Moving Beyond Pre-Deployment Access: Building a More Resilient Frontier AI Safety Regime'. Only the listing was found, so its arguments and recommendations are not summarised here.",
+      "source_url": "https://cetas.turing.ac.uk/",
+      "source_name": "Centre for Emerging Technology and Security (CETaS), The Alan Turing Institute",
+      "published_date": "unknown",
+      "category": "opinion",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Not read directly. Listed as December 2026 with no exact day, so it may fall outside the window. The URL is the CETaS homepage because the article URL was not found. Do not infer the content from the title."
+    },
+    {
+      "id": "cetas-commentary-intelligence-ai-assurance-2026-12",
+      "title": "CETaS commentary addresses how intelligence agencies assure AI",
+      "summary_en": "Temitope Lawal and Marion Oswald are listed as authors of a commentary titled 'Why Intelligence Agencies Should Not Assure AI One Model at a Time'. No abstract or body text was available, so the reasoning behind the title's position is not summarised here.",
+      "source_url": "https://cetas.turing.ac.uk/about/authors/temitope-lawal",
+      "source_name": "CETaS author page, The Alan Turing Institute",
+      "published_date": "unknown",
+      "category": "opinion",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Not read directly. Listed as December 2026 with no exact day, so it may fall outside the window. The URL is the author page because the article URL was not found."
+    }
+  ],
+  "coverage_note": "Thin coverage. www.turing.ac.uk could not be fetched (ENOTFOUND); it would need to be allowed in the session's network settings. All items rest on web search results, not on pages read directly. Only the FastNet 2.0 preprint has a date inside the 16-26 December window; the other three are labelled December 2026 with no day. Search date metadata was inconsistent, so the news and publications listings should be checked by hand. No December 2026 CETaS full research report was found; the latest seen was from November. Skipped: previously covered stories, a CETaS commentary on climate and national security (not AI-focused as far as its title shows), and the DARTER air traffic control assurance project (announcement date not found)."
+}
