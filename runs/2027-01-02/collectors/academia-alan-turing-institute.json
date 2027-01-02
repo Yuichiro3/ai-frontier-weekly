@@ -1,0 +1,20 @@
+{
+  "collector": "academia-collector",
+  "target": "The Alan Turing Institute",
+  "run_date": "2027-01-02",
+  "items": [
+    {
+      "id": "turing-misleading-suppliers-multi-agent-preprint",
+      "title": "Preprint simulates how misleading supplier reports affect multi-agent supply networks",
+      "summary_en": "Guangya Hao and co-authors, with affiliations reported to include Cambridge and The Alan Turing Institute, built a supply-chain simulation from an engineering company's historical delivery records. They tested five misleading reporting styles across four network structures. They report that optimistic and conservative reporting caused the largest service losses, and that network structure affected backlogs and ordering variability.",
+      "source_url": "https://arxiv.org/abs/2612.29733",
+      "source_name": "arXiv (cs.MA)",
+      "published_date": "2026-12-17",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "[preprint, not yet peer-reviewed] Taken from search results only; the arXiv page could not be fetched. Check the Turing affiliation, author list and submission date before use; the identifier number looks high for a 17 December submission. No link to this preprint from a Turing Institute page was found."
+    }
+  ],
+  "coverage_note": "Quiet holiday week. No Turing or CETaS announcement, report or talk dated 2026-12-26 to 2027-01-02 was found in search results. The one item is from the permitted period since 2026-12-16. WebFetch failed for www.turing.ac.uk and arxiv.org (hosts did not resolve; they would need to be allowed in the session's network settings), so all findings rely on WebSearch, which may miss recent pages. Considered and left out: (1) CETaS commentary by Maggie Chen on the climate crisis and national security (December 2026; only the title was seen, and it does not appear to be about AI); (2) Hamzi and Owhadi, arXiv:2611.16874 v2 (stamped 31 December; statistical methods paper, first identifier from November, not frontier AI); (3) two trustee appointments (3 December, pre-window, not research); (4) 'Frontier AI Risks: A practical way forward' (September 2026, pre-window; https://www.turing.ac.uk/news/publications/frontier-ai-risks-practical-way-forward), which the orchestrator may want only if earlier reports missed it. Items on the already-covered list were excluded."
+}

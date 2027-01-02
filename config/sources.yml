@@ -91,3 +91,19 @@ rotation_history:
       ~2026-08-15 to 2026-08-29 window), which should be re-checked once
       access constraints are resolved rather than assumed to mean no new
       evaluator output existed.
+  - run_date: "2027-01-02"
+    iso_week: "2026-W53"
+    note: >
+      Full default target list (15 collector calls plus 3 follow-up calls on
+      leads), 36 items. History entries between W35 and this one are missing
+      here because those runs sit in unmerged pull requests; W49 to W52 were
+      read from their branches for this comparison. METR, UK AISI and Meta AI
+      returned no items in a holiday week, so the only evaluator item is one
+      pre-window Epoch AI estimate. 21 source domains (10 to 25 in the
+      previous four runs), top four domains 33% of items. OpenAI and Anthropic
+      supplied 11 of 36 items (~31%, against ~21% in W52). Only 12 of 36 items
+      are dated inside the core window. Both Anthropic privacy items and the
+      fuller Google breach account came from follow-up calls, so chase leads
+      noted by other collectors. support.claude.com is readable directly, as
+      are www.anthropic.com, www.microsoft.com and github.com; most other
+      sites are still blocked (8 of 36 items read directly).

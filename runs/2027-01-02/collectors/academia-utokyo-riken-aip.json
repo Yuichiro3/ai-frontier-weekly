@@ -1,0 +1,56 @@
+{
+  "collector": "academia-collector",
+  "target": "University of Tokyo / RIKEN AIP",
+  "run_date": "2027-01-02",
+  "items": [
+    {
+      "id": "utokyo-riken-genee-education-ai-symposium",
+      "title": "UTokyo symposium set out to report a 300-student experiment on educational AI run with Google",
+      "summary_en": "The University of Tokyo's GENEE project held its fourth symposium on 20 December 2026, on whether educational AI changes how people learn. The programme listed the design and results of an experiment with 300 university students, run jointly with Google, plus a Google DeepMind talk on the LearnLM model. No published results or figures were found.",
+      "source_url": "https://fukutake.iii.u-tokyo.ac.jp/GENEE/",
+      "source_name": "GENEE project, Interfaculty Initiative in Information Studies, University of Tokyo",
+      "published_date": "2026-12-20",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "From search results only; page not read directly. Original language: Japanese. The date is the event date, not a page publication date. This is before the 12-26 window but after 12-16. The page reportedly says the event has ended. Do not state any experimental findings. Google co-involvement may overlap with the industry collector's scope."
+    },
+    {
+      "id": "utokyo-riken-genai-risk-assessment-program",
+      "title": "UTokyo information science school launches programme on generative AI risk assessment",
+      "summary_en": "The Graduate School of Information Science and Technology announced a social cooperation programme to build a risk assessment framework for generative AI models. It aims to organise methods for evaluating LLM performance and assessing the risks of generative AI applications, to improve reliability.",
+      "source_url": "https://www.i.u-tokyo.ac.jp/index_e.shtml",
+      "source_name": "Graduate School of Information Science and Technology, University of Tokyo",
+      "published_date": "2026-12-09",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "[pre-window] From search results only; page not read directly. The URL is the school's English home page, which lists the news item; no dedicated announcement URL was found. Funding, partner companies and duration were not established."
+    },
+    {
+      "id": "utokyo-riken-cross-centaur-decision-model",
+      "title": "Language model predicts a person's choices across different psychological tasks",
+      "summary_en": "Researchers at the University of Tokyo and the RIKEN Center for Brain Science describe Cross-Centaur, a model fine-tuned from Qwen3-8B that uses a person's behaviour in one task to predict their choices in another. The authors report that it beats off-the-shelf LLMs and the earlier Centaur model on held-out participants. They note that gains are smaller when the target task itself was held out.",
+      "source_url": "https://arxiv.org/abs/2610.23157",
+      "source_name": "arXiv",
+      "published_date": "unknown",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "[preprint, not yet peer-reviewed] [pre-window] From search results only; paper not read directly. The arXiv ID indicates October 2026. A search result shows the UTokyo Faculty of Letters (https://www.l.u-tokyo.ac.jp/) announcing research with a matching Japanese title on 2026-12-10; linking that announcement to this paper is an inference from the title and topic. The RIKEN affiliation is the Center for Brain Science, not AIP. Original language of the announcement: Japanese; the paper is in English."
+    },
+    {
+      "id": "utokyo-riken-matsuo-lab-aaai2027-looped-mamba",
+      "title": "Matsuo-Iwasawa Lab reports five AAAI 2027 acceptances, including work on looped Mamba models",
+      "summary_en": "The University of Tokyo lab announced that five of its papers were accepted to AAAI 2027. One studies looped (parameter-shared) Mamba language models and reports that they stay competitive on downstream tasks with fewer parameters, although deeper non-looped models did better on validation perplexity when compute was strictly matched. It also reports that early exiting can cut about half of the recurrent steps while largely keeping performance.",
+      "source_url": "https://weblab.t.u-tokyo.ac.jp/news/20261203_1/",
+      "source_name": "Matsuo-Iwasawa Lab, University of Tokyo",
+      "published_date": "2026-12-03",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "[pre-window] From search results only; page not read directly. Original language: Japanese. Accepted for a conference due in February 2027, so not yet formally published."
+    }
+  ],
+  "coverage_note": "Holiday week: no AI research release from the University of Tokyo or RIKEN AIP dated 2026-12-26 to 2027-01-02 was found by search. This does not prove that none exists. The only item after 12-16 is the GENEE symposium (12-20); the other three are pre-window. WebFetch to aip.riken.jp failed (host not resolvable under the session's network policy) and no other site was tried, so nothing here was read directly. aip.riken.jp needs to be allowed in the session's network settings for direct verification. Not included (all pre-12-16): a University of Tokyo Hospital study applying the Evo 2 genomic model to cardiomyopathy variants (a search summary gave 12-11, a second search could not confirm the date); a generative AI tool for editing anime hair (about 12-01); RIKEN AIP's 12-03 award notices; and RIKEN's 12-04 release on predicting cell features from gene information (AI content not confirmed). The already-covered topics were excluded."
+}

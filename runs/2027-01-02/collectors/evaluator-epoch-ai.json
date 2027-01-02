@@ -1,0 +1,20 @@
+{
+  "collector": "evaluator-institute-collector",
+  "target": "Epoch AI",
+  "run_date": "2027-01-02",
+  "items": [
+    {
+      "id": "epoch-nvidia-euv-capacity-share",
+      "title": "Epoch AI estimates Nvidia's AI chips use 6-9% of world EUV lithography capacity",
+      "summary_en": "Epoch AI estimates that Nvidia's AI chips used about 6-9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023. It attributes much of the rise to high-bandwidth memory and projects that the share could reach about 6-11% in the first half of 2027.",
+      "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source_name": "Epoch AI Data Insights",
+      "published_date": "2026-12-22",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "PRE-WINDOW (dated 2026-12-22, one day before the 12-23 cut-off); not in the already-covered list. Taken from search results only; the page was not read because epoch.ai could not be reached. These are modelled estimates, not reported figures, and the 2027 values are forecasts. A search summary gave a Q1 2026 central estimate of about 6.8% (5th-95th percentile about 5.4-8.6%) and attributed about 60% of the increase to high-bandwidth memory. Epoch notes that only TSMC, SK hynix and Samsung use the relevant scanners for Nvidia chips, so the share of capacity actually available to Nvidia would be higher; it has not estimated by how much."
+    }
+  ],
+  "coverage_note": "No new Epoch AI publication dated within 2026-12-26 to 2027-01-02 was found, and nothing new dated 12-23 or later beyond already-covered topics. This does not prove that nothing was published: WebFetch to epoch.ai failed (host could not be resolved, consistent with the session's network policy), so all checks relied on WebSearch, whose index may lag and whose date metadata was inconsistent. epoch.ai would need to be allowed in the session's network settings for direct verification. The only item listed is one pre-window data insight (12-22). Search results also showed dataset refresh labels dated late December (cyber vulnerabilities 12-29; AI data centers possibly 12-31, conflicting with 12-14). No accompanying analysis was found, so these are not listed as items. No December Epoch Brief newsletter or late-December Gradient Updates issue turned up."
+}

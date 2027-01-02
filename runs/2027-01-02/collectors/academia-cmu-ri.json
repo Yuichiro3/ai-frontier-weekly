@@ -1,0 +1,32 @@
+{
+  "collector": "academia-collector",
+  "target": "Carnegie Mellon University - Robotics Institute",
+  "run_date": "2027-01-02",
+  "items": [
+    {
+      "id": "cmu-omnicone-panoramic-drone-flight-2612-33360",
+      "title": "Preprint: OmniCone targets lightweight omnidirectional obstacle avoidance for small drones",
+      "summary_en": "A preprint co-authored by Sebastian Scherer of the CMU Robotics Institute with external researchers describes a system that uses four fisheye cameras to predict a compact map of free space and plan stopping paths on a low-power onboard chip. The authors report that it reached the goal without collision in 95% of 160 tests in simulated twins of real scenes, compared with 80% for the best of seven baselines.",
+      "source_url": "https://arxiv.org/abs/2612.33360",
+      "source_name": "arXiv (preprint)",
+      "published_date": "2026-12-20",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "[preprint, not yet peer-reviewed] Read only through search-result text, not fetched. Date is v1 submission; v3 is dated 2026-12-25 (before the 12-26 window start, but after the 12-18 cutoff). Scherer is not on the v1 author list but appears on v3. The number of digital twins and sites also differs between v1 and the later version. The PDF header says it was submitted to IEEE Transactions on Robotics (under review). Results are from simulated twins, not a measure of real-world flight success. The link is on arXiv; no official CMU page linking to it was found."
+    },
+    {
+      "id": "cmu-recursive-sim-to-real-2612-46234",
+      "title": "Preprint: robot policy and simulator are improved in alternation using real-world trials",
+      "summary_en": "A technical report led mainly by Persim Labs authors, with one CMU co-author, alternates between training a robot policy in simulation and re-fitting the simulator to what the real robot did. In tests on a two-handed robot playing piano pieces, the authors report large drops in note errors, including from 245 to zero on one passage.",
+      "source_url": "https://arxiv.org/abs/2612.46234",
+      "source_name": "arXiv (preprint)",
+      "published_date": "unknown",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "[preprint, not yet peer-reviewed] Read only through search-result text. The exact submission date was not established (December 2026 arXiv ID), so its place in the window is unconfirmed. The CMU link is a single co-author, Silong Yong, who according to search results is listed as a PhD student in the RI people directory; this is not an RI-led work. The authors say the attribution of gains is observational, not a controlled ablation, and that four pieces say little about other repertoire."
+    }
+  ],
+  "coverage_note": "Quiet holiday week: no official Robotics Institute or CMU news item dated 2026-12-26 to 2027-01-02 was found through search. WebFetch to www.ri.cmu.edu failed (host not resolvable; it would need to be allowed in the session's network settings), so everything here comes from search-result text and the search may be incomplete. Considered and left out: 'Knitting a New Future for Robot Fashion' (RI news, dated 2026-11-24, pre-window); ThinkTime-Bench (arXiv 2612.48092, 2026-12-30; one CMU-affiliated co-author, no RI link established); EgoX (arXiv 2611.16728; November preprint revised in late December); SafeRuna (arXiv 2612.50642; CMU involvement not confirmed). Excluded as already covered: legged robots on factory floors, DARPA Surgical Competition, sound localization preprint 2612.28126."
+}
