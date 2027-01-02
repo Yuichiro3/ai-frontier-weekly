@@ -1,0 +1,7 @@
+{
+  "collector": "evaluator-institute-collector",
+  "target": "UK AI Security Institute (AISI)",
+  "run_date": "2027-01-02",
+  "items": [],
+  "coverage_note": "Searches surfaced no new AISI publication for the window 2026-12-26 to 2027-01-02, and no uncovered AISI item dated 2026-12-18 or later. The December AISI items that appeared in results are on the already-covered list or belong to the same releases (for example, the monitorability primer and arXiv 2612.03862, and the NCSC companion post to the 12-01 cyber range result). This is not a confirmed absence. WebFetch to www.aisi.gov.uk failed to resolve (the host appears to be outside the session's allowed network domains and would need to be allowed in the network settings). No official page was read directly, and the search index may lag, especially for holiday-period posts."
+}

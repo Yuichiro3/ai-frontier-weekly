@@ -1,0 +1,7 @@
+{
+  "collector": "industry-leader-collector",
+  "target": "Meta AI",
+  "run_date": "2027-01-02",
+  "items": [],
+  "coverage_note": "No new Meta AI items dated 2026-12-23 to 2027-01-02 were found, apart from nothing excluded as already covered. This rests on WebSearch results only: about.fb.com failed to resolve (outside the session's allowed network domains), and no other official page was fetched, so late posts that are not yet indexed could be missing. Searches were limited to ai.meta.com, about.fb.com and engineering.fb.com; Meta's official social accounts and interview transcripts were not checked. Pre-window items seen in search results, not in the covered list and left out as not newly relevant: Muse launch in India (about 2026-12-15), Muse for Small Business launch in Australia (about 2026-12-10), a Meta Engineering framework for anonymizing unstructured data (2026-12-16, https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/), and a research publication, 'Curse of Corpus', on evaluating step-level verifiers in reasoning models (2026-12-18, https://ai.meta.com/research/publications/curse-of-corpus-do-models-reason-beyond-counting-and-composition/)."
+}

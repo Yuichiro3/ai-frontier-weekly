@@ -1,0 +1,44 @@
+{
+  "collector": "wildcard",
+  "target": "wildcard",
+  "run_date": "2027-01-02",
+  "items": [
+    {
+      "id": "wildcard-willison-skydive-voice-3d-printing",
+      "title": "Simon Willison voice-controls 3D modeling and printing with OpenAI's Skydive",
+      "summary_en": "Developer Simon Willison reports using OpenAI's Skydive voice feature on his Mac to operate Bambu Studio, a 3D-printing program. He described a simple object aloud, and the system modeled it and sent it to the printer. He compared the experience to talking with Jarvis, the assistant in the Iron Man films.",
+      "source_url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source_name": "Simon Willison's Weblog",
+      "published_date": "2026-12-30",
+      "category": "product",
+      "tone": "playful",
+      "confidence": "primary-inferred",
+      "notes": "From search results only; the original page could not be fetched. Date matches the URL. This is a short personal anecdote about a simple object, with no technical detail or reliability testing."
+    },
+    {
+      "id": "wildcard-goedecke-keep-hiring-engineers",
+      "title": "Sean Goedecke argues it is too early to replace software engineers with LLMs",
+      "summary_en": "Software engineer Sean Goedecke argues that managers should keep hiring human engineers. In his view, people still add value by catching clear architectural mistakes and steering models toward the company's goals, so human-model teams beat either one alone. He points out that Anthropic and OpenAI still hire engineers.",
+      "source_url": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers",
+      "source_name": "Sean Goedecke's blog",
+      "published_date": "2026-12-27",
+      "category": "opinion",
+      "tone": "contrarian",
+      "confidence": "primary-inferred",
+      "notes": "From search results only; the full essay was not read. The date comes from a search summary of the blog's post listing. This is an opinion argument, not an empirical study."
+    },
+    {
+      "id": "wildcard-ronacher-endings-and-beginnings",
+      "title": "Armin Ronacher reviews a year of agentic engineering; concern about experienced people opting out is highlighted",
+      "summary_en": "Developer Armin Ronacher published an end-of-year essay, \"Endings and Beginnings\", on the state of agentic engineering (building software with AI agents) and where it should go. Simon Willison, linking to it, said he shares the concern that people who have opted out are the ones whose voices and experience are most needed. He wants them in the debate about moral questions and changes to work.",
+      "source_url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source_name": "Simon Willison's Weblog (link post on Armin Ronacher's essay)",
+      "published_date": "2026-12-27",
+      "category": "opinion",
+      "tone": "contrarian",
+      "confidence": "secondary-source",
+      "notes": "Ronacher's original essay was not read and its URL was not established; the cited link is Willison's commentary, seen only through search results. Do not attribute more specific arguments to Ronacher without reading the original. 'Contrarian' is a loose label; the piece is a reflective review. It shares a source site with the Skydive item."
+    }
+  ],
+  "coverage_note": "Coverage is limited. simonwillison.net did not resolve in this session (it is outside the allowed network domains, and would need to be added to the network settings for direct reading). No other blog page was fetched, so no item is primary-confirmed. Hacker News front-page rankings could not be checked, and no suitable open-source GitHub experiment dated within the window was found. Excluded as out of window: Tracebit's study of AI hacking agents distracted by video games (post dated 2026-12-09, https://tracebit.com/blog/agents-play-games). Lead outside wildcard scope, for the Orchestrator or the Anthropic collector: search results describe a late-December controversy over a hidden device-check component in the Claude Desktop app, which Anthropic reportedly shut down (https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/). It was seen in search snippets only and is unverified."
+}

@@ -1,0 +1,7 @@
+{
+  "collector": "evaluator-institute-collector",
+  "target": "METR",
+  "run_date": "2027-01-02",
+  "items": [],
+  "coverage_note": "No new METR publications were found for 2026-12-23 to 2027-01-02 (window 2026-12-26 to 2027-01-02). This rests on five metr.org-restricted WebSearch queries, not on a direct check: the one WebFetch of https://metr.org/blog/ failed because the network policy does not allow metr.org, and the search index may lag, so a late-December post could have been missed. The latest items surfaced were dated 2026-12-22, and those were already covered. A pre-window METR note dated 2026-12-05 (https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/), on a possible explanation for discrepancies in a capability trend break, is not in the already-covered list. It appeared only as a search result and was not read, so it is not included as an item. Please allow metr.org in the session's network settings so future runs can check the blog and notes pages directly."
+}

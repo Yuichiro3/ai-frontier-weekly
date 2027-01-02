@@ -1,0 +1,32 @@
+{
+  "collector": "academia-collector",
+  "target": "Stanford HAI",
+  "run_date": "2027-01-02",
+  "items": [
+    {
+      "id": "hai-benchmark-gag-clauses",
+      "title": "Stanford scholars report a rise in terms that restrict AI benchmarking",
+      "summary_en": "Stanford scholars identified more than 1,500 documents with terms that prohibit or limit benchmarking, and found that their share grew by about 70% in a 2019-26 subsample of contracts. The authors argue that some of these terms may be unlawful and propose a model state statute to protect benchmarking.",
+      "source_url": "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it",
+      "source_name": "Stanford HAI News",
+      "published_date": "2026-12-08",
+      "category": "policy",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Pre-window (before 2026-12-26 and before the 2026-12-18 cutoff). Taken from search results; the official page was not read directly. The underlying work, 'The Rise of Benchmark Gag Clauses', is cited as a Stanford technical report; no peer review was found, so treat it as not yet peer-reviewed. The documents span many industries, not only AI."
+    },
+    {
+      "id": "hai-ai-cybersecurity-five-questions",
+      "title": "Stanford experts set out five AI cybersecurity questions for policymakers",
+      "summary_en": "Stanford faculty and policy experts discuss how AI is changing cyber risk, including how serious the threat is, defenders' access to models and the role of open models. Views include concern that policymakers underestimate the danger and that vetted-access programs leave out many defenders.",
+      "source_url": "https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with",
+      "source_name": "Stanford HAI News",
+      "published_date": "2026-12-15",
+      "category": "opinion",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Pre-window (before 2026-12-26 and before the 2026-12-18 cutoff). Expert commentary, not a research result. Taken from search results; the official page was not read directly."
+    }
+  ],
+  "coverage_note": "No new Stanford HAI research or announcement dated 2026-12-26 to 2027-01-02 was found in search; this does not prove that none was published. The only additional item found from 2026-12-18 onward, apart from the excluded predictions piece, was the 'Most-Read Stories of 2026' roundup (https://hai.stanford.edu/news/most-read-stories-of-2026), omitted because it repackages older stories. Both listed items are pre-window. An arXiv preprint on AI companion evaluations (2612.23067) was omitted because a Stanford affiliation could not be confirmed. Direct fetches of hai.stanford.edu and arxiv.org failed (host did not resolve under the session's network policy), so all items rest on search results; those domains would need to be allowed in the session's network settings for direct verification. Collected 2027-01-02. This output was not written to a file (no Write tool); the caller should save it to runs/2027-01-02/collectors/academia-stanford-hai.json."
+}

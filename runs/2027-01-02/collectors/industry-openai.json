@@ -1,0 +1,68 @@
+{
+  "collector": "industry-leader-collector",
+  "target": "OpenAI",
+  "run_date": "2027-01-02",
+  "items": [
+    {
+      "id": "openai-chatgpt-codex-sound-generation",
+      "title": "OpenAI adds sound generation to ChatGPT Work and Codex",
+      "summary_en": "ChatGPT release notes say users can now generate and layer sound effects, ambience, instrumental music and speech from text prompts in Work and Codex. The feature is rolling out to all paid plans on web and desktop, and is not currently available through the API.",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI Help Center, ChatGPT release notes",
+      "published_date": "2026-12-23",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Text obtained from search results; the page was not opened. Dated before the 2026-12-26 window but within the accepted cutoff of 2026-12-23."
+    },
+    {
+      "id": "openai-gpt-5-6-sol-terra-retirement",
+      "title": "OpenAI retires GPT-5.6 Sol and Terra for eligible paid users",
+      "summary_en": "ChatGPT release notes say GPT-5.6 Sol has been retired in Chat, and GPT-5.6 Sol and Terra in Work, for eligible paid users. GPT-5.6 Luna remains available in Work and Codex.",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI Help Center, ChatGPT release notes",
+      "published_date": "2026-12-23",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "From search results; the page was not opened. Search summaries differ slightly on whether the Sol and Terra retirement also covers Codex. Dated before the window but within the accepted cutoff."
+    },
+    {
+      "id": "openai-animating-worlds",
+      "title": "OpenAI publishes a preview of editable animation made with GPT-Ada",
+      "summary_en": "An OpenAI post describes how artists can use GPT-Ada to write code and operate 3D tools that build characters, environments and camera movements. Artists can keep refining a scene through conversation or edit its elements by hand.",
+      "source_url": "https://openai.com/index/animating-worlds/",
+      "source_name": "OpenAI official website",
+      "published_date": "2026-12-23",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "From search results; the page was not opened. Follow-up to the already-covered Voyager / GPT-Ada announcement, with no new access terms found, so it can be dropped if that counts as a duplicate. GPT-Ada access is a limited, invitation-only preview. Dated before the window but within the accepted cutoff."
+    },
+    {
+      "id": "openai-canada-office-toronto",
+      "title": "OpenAI announces a Toronto office",
+      "summary_en": "OpenAI says it is opening an office in Toronto, hiring locally and planning to grow the team substantially. The company says Canada is among its top 10 markets globally for API developers.",
+      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "source_name": "OpenAI official website",
+      "published_date": "2026-12-22",
+      "category": "policy",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "PRE-WINDOW (before 2026-12-23). From search results; the page was not opened. No opening date or address was found."
+    },
+    {
+      "id": "openai-chatgpt-financial-services-astra",
+      "title": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra",
+      "summary_en": "OpenAI announced that ChatGPT for Financial Services now uses GPT-6.3 Astra and adds features such as company screeners, earnings-call replay and more data sources. The company reports that the model averaged 50.9% on 56 internal investment banking tasks, compared with 46.8% for a competitor model it names as Claude Fable 5.2.",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "source_name": "OpenAI official website",
+      "published_date": "2026-12-22",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "PRE-WINDOW. From search results; the page was not opened. Publication date is uncertain: results showed both 2026-12-11 and 2026-12-22. The benchmark is internal and self-reported, and no independent check was found. Related to the already-covered GPT-6.3 Astra launch."
+    }
+  ],
+  "coverage_note": "No official OpenAI announcement dated 2026-12-26 to 2027-01-02 was found in search results; this is not proof that none exists. The items above date from 2026-12-22 to 2026-12-23. openai.com could not be fetched (the host did not resolve under the session's network settings), so nothing is primary-confirmed; openai.com would need to be allowed in the network settings for direct verification. Checked but not listed: 'A Sonnet for Another Machine' (2026-12-23) resolves to the EIM-1 behavior post, already covered. The 'Research acceleration: The jagged frontier' report appears to date from 2026-11-18 despite a later update. The GPT-Ada physics preprints post (2026-12-21) is pre-window and tied to the covered GPT-Ada launch. Holiday usage-limit reset complaints appeared only in user forum posts, so they were excluded."
+}

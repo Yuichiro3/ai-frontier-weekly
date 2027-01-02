@@ -1,0 +1,44 @@
+{
+  "collector": "industry-leader-collector",
+  "target": "Microsoft (AI)",
+  "run_date": "2027-01-02",
+  "items": [
+    {
+      "id": "microsoft-mai-cyber-2-flash-mdash-2026-12-31",
+      "title": "Microsoft makes MAI Cyber 2 Flash security model available in MDASH in select regions",
+      "summary_en": "Microsoft says preview customers can use its smaller cybersecurity model in MDASH in Japan East, France Central and West US, with a 50% inference discount for eligible customers through May 31, 2027. In Microsoft's internal MDASH test it reached 85.14% task success against 90.70% for GPT-6 Cyber, at a much lower stated inference cost. Availability in Microsoft Perception is targeted for Q1 2027.",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "source_name": "Microsoft Security Blog",
+      "published_date": "2026-12-31",
+      "category": "model-release",
+      "tone": "neutral",
+      "confidence": "primary-confirmed",
+      "notes": "Read via WebFetch, which returns a model-generated extraction of the page. The model was first introduced at Ignite 2026; the update here is availability and new figures. Results are internal, and pen-testing results are described as preliminary. The extraction shows the post giving the cost relative to GPT-6 Cyber as about 11% in the introduction and about 5% (with the promotional discount) in a figure caption. Cost comparisons cover model inference at list prices only."
+    },
+    {
+      "id": "microsoft-mai-2026-year-in-review",
+      "title": "Microsoft AI publishes 2026 year-in-review stressing price-performance of its MAI models",
+      "summary_en": "Microsoft AI's recap says its models offer performance near or above leading rival models at lower cost in areas such as coding, cybersecurity, image editing and transcription. It also reports that MAI models help 3 million developers in GitHub Copilot and power 10 million clinical conversations a month in Dragon Copilot.",
+      "source_url": "https://microsoft.ai/news/mai-2026-year-in-review/",
+      "source_name": "Microsoft AI News",
+      "published_date": "2026-12-30",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "From search results only; microsoft.ai could not be fetched, and the date comes from the search summary. All benchmark, cost and adoption figures are Microsoft's own; no independent check was found. It is mainly a recap of earlier releases."
+    },
+    {
+      "id": "microsoft-ai-attack-threat-intel-defenses-2026-12-30",
+      "title": "Microsoft details Storm-3429 campaign it assesses used an agentic attack framework, and related defenses",
+      "summary_en": "Microsoft says an actor signed in to Entra ID tenants using integration credentials stored in Ivanti's IT service management product, and it assesses that an agentic offensive framework automated the activity. The post recommends response steps and describes Defender and Perception protections, some still in preview. It also covers a Node.js 26 flaw (CVE-2026-143945), with no exploitation observed as of December 30.",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "source_name": "Microsoft Security Blog",
+      "published_date": "2026-12-30",
+      "category": "safety",
+      "tone": "neutral",
+      "confidence": "primary-confirmed",
+      "notes": "Read via WebFetch extraction. Partly a roundup: the underlying Storm-3429 post (2026-12-22) and ARTEX defenses post (2026-12-21) are pre-window. It also recaps the already-covered December 23 'agentic attackers' conversations' research, which should not be counted twice. The use of an agentic framework is Microsoft's assessment."
+    }
+  ],
+  "coverage_note": "Holiday week: three items found, two read on official pages and one from search results only. The Microsoft Research blog index showed no posts newer than 2026-12-14. blogs.microsoft.com and microsoft.ai failed to resolve in this session and need to be allowed in its network settings for direct reading. azure.microsoft.com and techcommunity.microsoft.com were not fetched directly, only included in domain-limited search. Searches surfaced no new On the Issues posts for December 28-30, but search indexing may be incomplete. Pre-window items not in the covered list and left out include GPT-6.3 Astra in Microsoft Copilot (reported as December 17) and the 'AI safety can't wait' policy post (December 8)."
+}

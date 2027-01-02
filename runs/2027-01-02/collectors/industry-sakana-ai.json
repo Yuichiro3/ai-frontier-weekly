@@ -1,0 +1,44 @@
+{
+  "collector": "industry-leader-collector",
+  "target": "Sakana AI",
+  "run_date": "2027-01-02",
+  "items": [
+    {
+      "id": "sakana-defense-are-interview",
+      "title": "Sakana AI publishes interview with a defense-team Applied Research Engineer",
+      "summary_en": "A Sakana AI blog interview describes an engineer's work designing defense decision-support systems that use image and speech recognition, LLMs and AI agents. It describes field use and quick iteration on user feedback, and says choosing a non-AI method when appropriate is part of the role.",
+      "source_url": "https://sakana.ai/defense-are-interview-2026/",
+      "source_name": "Sakana AI Official Blog",
+      "published_date": "2026-12-28",
+      "category": "opinion",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Original in Japanese. The official page was not opened (sakana.ai is blocked); the content and the blog-index date come from search results. Company recruiting-style interview, not a product or research release."
+    },
+    {
+      "id": "sakana-code-acp-development",
+      "title": "Sakana Code repository adds Agent Client Protocol support in late December",
+      "summary_en": "Commits to the official Sakana Code repository between December 27, 2026 and January 1, 2027 add support for running the coding agent over ACP (Agent Client Protocol), including session creation and resumption. A December 26 commit also adds recoverable session relocation and restore.",
+      "source_url": "https://github.com/SakanaAI/SakanaCode/commits/main",
+      "source_name": "SakanaAI official GitHub (SakanaCode)",
+      "published_date": "2027-01-01",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-confirmed",
+      "notes": "Commit history was read directly. This is development activity, not an announcement: the releases page lists no releases, and one December 27 commit calls the 'sakana acp' command hidden. The date is that of the latest commit seen. The expansion of 'ACP' as Agent Client Protocol is the collector's reading of the abbreviation, not stated in the commit titles. Sakana Code itself was launched before the window (about December 14-15, per search results)."
+    },
+    {
+      "id": "sakana-fugu-pricing-change-jan5",
+      "title": "Sakana Fugu moves to fixed pricing by input context length on January 5, 2027",
+      "summary_en": "Sakana AI's pricing information says that from January 5, 2027 at 10:00 JST, the fugu model will be billed at fixed rates that depend only on input context length: USD 5 input and USD 25 output per million tokens below 272K, and USD 7 and USD 35 at 272K or above. The change does not apply to Fugu Max, Ultra or Cyber, and subscribers' effective usage allowance may change.",
+      "source_url": "https://sakana.ai/fugu/",
+      "source_name": "Sakana AI official product page",
+      "published_date": "unknown",
+      "category": "product",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "Included because it takes effect just after the window. The announcement date could not be established and may be pre-window. Details come from search results that drew on official sakana.ai and console.sakana.ai pages, which were not opened; check the rates against https://console.sakana.ai/pricing before publishing."
+    }
+  ],
+  "coverage_note": "Quiet holiday week. No new model release, research paper or partnership announcement from Sakana AI was found dated 2026-12-26 to 2027-01-02. The items are a blog interview, repository activity and an upcoming price change. Access limits: sakana.ai and arxiv.org could not be fetched and need to be allowed in the session's network settings for full verification; github.com was readable. Not itemized: (1) pre-window announcements not on the already-covered list, namely the Hitachi alliance on cybersecurity and sovereign AI (2026-12-11, https://sakana.ai/hitachi-sakanaai/) and the Sakana Code / Fugu Max v2 launch (about 2026-12-14/15, https://sakana.ai/sakana-code-release/); (2) a v2 dated 2026-12-29, per search results, of a sparse-attention preprint with a Sakana AI co-author, first posted before the window (https://arxiv.org/html/2611.04313); (3) the LongTail-TTS code repository (https://github.com/SakanaAI/longtail-tts), treated as part of the already-covered Japanese TTS story."
+}

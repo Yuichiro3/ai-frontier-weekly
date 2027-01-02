@@ -1,0 +1,44 @@
+{
+  "collector": "academia-collector",
+  "target": "MIT CSAIL",
+  "run_date": "2027-01-02",
+  "items": [
+    {
+      "id": "csail-workspace-models-robot-memory",
+      "title": "CSAIL and CMU propose 'Workspace Models' as a lightweight memory for robots",
+      "summary_en": "Researchers from MIT CSAIL and Carnegie Mellon use large vision-language models during training to teach a smaller memory model, so robots do not need to query the large models during deployment. According to the institute's news article, the system picked up and put away cubes about 92% of the time, roughly 25 percentage points higher than the next-best approach.",
+      "source_url": "https://www.csail.mit.edu/news/new-form-memory-helps-robots-learn-complex-skills",
+      "source_name": "MIT CSAIL News",
+      "published_date": "2026-12-01",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "[pre-window] Taken from search results; the page was not read directly. The work was reported as presented at the Conference on Robot Learning (CoRL). Paper: https://arxiv.org/abs/2609.20820. The success rate is the authors' own result."
+    },
+    {
+      "id": "csail-clef-eeg-foundation-model",
+      "title": "CLEF, an EEG foundation model, detects signs of many conditions and drugs from routine recordings",
+      "summary_en": "A team led by Dina Katabi, including co-authors from MIT CSAIL and Brigham and Women's Hospital, built a model that reads 20-minute EEG recordings and flags signs of hundreds of conditions and medications. The project page reports that it did better than five other EEG foundation models on 227 of 234 clinical tasks.",
+      "source_url": "https://www.csail.mit.edu/news/reading-brains-own-language-ai-model-learns-spot-diseases-and-drug-effects-directly-eeg",
+      "source_name": "MIT CSAIL News",
+      "published_date": "2026-12-03",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "[pre-window] Taken from search results; the page was not read directly, and the date should be checked. The project page (https://clef.csail.mit.edu/) lists it as a NeurIPS 2026 paper, with paper and weights marked 'coming soon' there; an arXiv version is at https://arxiv.org/abs/2605.10817. Reported limits: not built for real-time monitoring and cannot yet explain which parts of a recording drove a prediction. This is a research result, not a validated clinical tool."
+    },
+    {
+      "id": "csail-network-of-theseus",
+      "title": "'Network of Theseus' converts a trained network into a more efficient architecture one part at a time",
+      "summary_en": "The method replaces the components of a guide network with modules from a target architecture step by step, aligning their internal representations. The preprint reports that this keeps much of the original performance even across large changes, such as from GPT-2 to a recurrent network, which could reduce memory and power needs at deployment.",
+      "source_url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "source_name": "MIT News",
+      "published_date": "2026-12-09",
+      "category": "research",
+      "tone": "neutral",
+      "confidence": "primary-inferred",
+      "notes": "[pre-window] Taken from search results; the page was not read directly. The date comes from the search summary and URL. The paper (https://arxiv.org/abs/2512.04198) was first posted in December 2025; [preprint, peer-review status not checked]. The CSAIL link rests on the news coverage quoting CSAIL-linked researcher Vighnesh Subramaniam; the full author affiliations were not checked."
+    }
+  ],
+  "coverage_note": "No new MIT CSAIL announcement or clearly CSAIL-authored preprint dated 2026-12-18 to 2027-01-02 was found through search. This does not prove that nothing was published. All three items are pre-window (2026-12-01 to 2026-12-09) and were not on the already-covered list given to this collector; earlier reports were not checked, so the Orchestrator should deduplicate or drop them. LARS and antidepressant detection from breathing were excluded as already covered. AlgoPilot (MIT News, about 2026-12-10, arXiv 2611.04079) was left out because CSAIL affiliation could not be confirmed. Direct fetching of news.mit.edu failed (host not resolvable, likely outside the session's allowed network domains), so no page was read directly; news.mit.edu would need to be allowed in the network settings to verify these items."
+}

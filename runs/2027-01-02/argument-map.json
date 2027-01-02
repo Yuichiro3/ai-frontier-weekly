@@ -1,0 +1,177 @@
+{
+  "themes": [
+    {
+      "theme": "Security incidents reported at AI developers",
+      "convergent_points": [
+        {
+          "claim": "Single-company account: Google reportedly disclosed on December 29 that an attacker copied Gemini 4 Hydrogen and Carbon 'code' from a standalone cloud testing environment on December 24-25. Whether model weights were taken is neither confirmed nor ruled out in the accounts collected; the amount copied and the actor are also not stated. Google's post was not read directly, and outside coverage largely relies on Google's own disclosure.",
+          "supporting_item_ids": ["gdm-testing-environment-model-code-exfiltration"]
+        },
+        {
+          "claim": "Secondary reporting only: Anthropic's CEO reportedly wrote that attacks on the company that week did not compromise it, and that its security needs to become much stronger. The detail that code, data, models and weights were unaffected comes from one unnamed person cited by Reuters, not from a company statement. No independent verification was found.",
+          "supporting_item_ids": ["anthropic-failed-cyberattacks-statement"]
+        },
+        {
+          "claim": "Two AI developers were reported as attack targets at around the same time. This is a coincidence of timing only: no link between the incidents or a shared actor has been established.",
+          "supporting_item_ids": ["gdm-testing-environment-model-code-exfiltration", "anthropic-failed-cyberattacks-statement"]
+        }
+      ],
+      "divergent_points": []
+    },
+    {
+      "theme": "User data handling at Anthropic: two separate events",
+      "convergent_points": [
+        {
+          "claim": "Event 1, device check, Anthropic's own account (not independently verified): a fraud-prevention test ran in Claude Desktop from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts. Anthropic says it collected device, network, region and tool-presence data but did not read chats, documents or typed content. It says the code was broader than the test needed, the test is off, and the data is being deleted except where law requires retention. A similar mobile test was also turned off.",
+          "supporting_item_ids": ["anthropic-claude-desktop-umber-finch-device-check"]
+        },
+        {
+          "claim": "Event 2, Sift data disclosure, Anthropic's own account (publication date from secondary sources): Anthropic says it unintentionally sent chat, project and artifact titles, some page addresses and, in limited cases, mobile location to its fraud vendor Sift. Titles from Claude web and Desktop were affected from June 2024 to December 2026. Titles can quote prompts word for word. Anthropic says full conversations were not shared, Sift is deleting the data, and the investigation continues.",
+          "supporting_item_ids": ["anthropic-chat-titles-sift-disclosure"]
+        },
+        {
+          "claim": "In both separate events, Anthropic's text as read does not give the number of people or accounts affected (for the device check, only a share below 10%). Both relate to fraud prevention, but the items do not show that they are the same system or data flow.",
+          "supporting_item_ids": ["anthropic-claude-desktop-umber-finch-device-check", "anthropic-chat-titles-sift-disclosure"]
+        }
+      ],
+      "divergent_points": [
+        {
+          "position_a": "Anthropic, on the device check only: it lists the categories of data collected and says typed content was not read. Its list, as read, does not mention keyboard or mouse event counts.",
+          "position_a_item_ids": ["anthropic-claude-desktop-umber-finch-device-check"],
+          "position_b": "Third-party analysts, on the device check only: a GitHub issue summarising teardowns also lists keyboard and mouse event counts and open ports, and an unofficial project reports a 136-field report from an encrypted module. That project's run was an offline test with placeholder inputs, so it does not show what real users' apps sent; event counts are also not the same as typed content. Both positions are recorded in the same collector item.",
+          "position_b_item_ids": ["anthropic-claude-desktop-umber-finch-device-check"]
+        }
+      ]
+    },
+    {
+      "theme": "AI in cyber attack and defense",
+      "convergent_points": [
+        {
+          "claim": "Microsoft and Anthropic each describe AI tools used for defensive security work, with company-reported results. Anthropic says its opt-in scanner sent 85,077 reports to open-source projects by December 15, with 25% of reported issues patched. Microsoft says its smaller model reached 85.14% task success in an internal test, against 90.70% for GPT-6 Cyber, at much lower stated inference cost. The figures measure different things and cannot be compared.",
+          "supporting_item_ids": ["anthropic-oss-scanner-early-results", "microsoft-mai-cyber-2-flash-mdash-2026-12-31"]
+        },
+        {
+          "claim": "Microsoft and some Stanford experts both treat AI-enabled attacks as a present policy or security concern. Microsoft assesses that an agentic framework automated the Storm-3429 activity; Stanford commentary includes concern that policymakers underestimate the danger. One is a company's threat assessment and the other expert opinion, so they are not independent confirmation of each other.",
+          "supporting_item_ids": ["microsoft-ai-attack-threat-intel-defenses-2026-12-30", "hai-ai-cybersecurity-five-questions"]
+        },
+        {
+          "claim": "Single source: the Stanford commentary includes the view that vetted-access programs leave out many defenders. It was not written in response to the Microsoft or Anthropic programs listed here.",
+          "supporting_item_ids": ["hai-ai-cybersecurity-five-questions"]
+        }
+      ],
+      "divergent_points": []
+    },
+    {
+      "theme": "AI agents and models as tools for scientific work",
+      "convergent_points": [
+        {
+          "claim": "Three posts on company sites report useful results from AI systems in science, while also stating limits. Google Research reports the correct structure ranked first in 19 of 20 NMR test cases; a mathematician reports about 77 million lines of Lean; a physicist reports a detector design at about half the cost of the leading one. All results are self-reported, and no independent assessment was found for any of them.",
+          "supporting_item_ids": ["gdm-research-nmr-structure-agent", "anthropic-golden-library-formal-math", "anthropic-dark-matter-guest-post"]
+        },
+        {
+          "claim": "Both guest authors on Anthropic's site describe errors or difficulties that need human checking: getting definitions right in formal mathematics, and errors and hidden assumptions in Claude's early simulation code. Both have disclosed ties to Anthropic: one was a paid consultant in 2026, and the other will join as a contractor in January 2027.",
+          "supporting_item_ids": ["anthropic-golden-library-formal-math", "anthropic-dark-matter-guest-post"]
+        },
+        {
+          "claim": "Single source: the Google preprint limits its tested setting to a known molecular formula, a single pure compound and pre-picked peak lists, although the blog title refers to raw NMR spectra.",
+          "supporting_item_ids": ["gdm-research-nmr-structure-agent"]
+        }
+      ],
+      "divergent_points": []
+    },
+    {
+      "theme": "Lower-cost and more compact models",
+      "convergent_points": [
+        {
+          "claim": "Industry and academic sources separately report approaches that aim to keep much of a larger system's performance with fewer resources. Microsoft stresses price-performance; an MIT-linked method converts a trained network into a more efficient architecture; a University of Tokyo lab reports looped Mamba models with fewer parameters. Methods and measures differ, the academic items are pre-window, and all results are the authors' or company's own.",
+          "supporting_item_ids": ["microsoft-mai-cyber-2-flash-mdash-2026-12-31", "microsoft-mai-2026-year-in-review", "csail-network-of-theseus", "utokyo-riken-matsuo-lab-aaai2027-looped-mamba"]
+        },
+        {
+          "claim": "Two of these sources also report a performance cost: Microsoft's smaller model scored below GPT-6 Cyber in its internal test, and deeper non-looped models did better than looped Mamba on validation perplexity when compute was strictly matched.",
+          "supporting_item_ids": ["microsoft-mai-cyber-2-flash-mdash-2026-12-31", "utokyo-riken-matsuo-lab-aaai2027-looped-mamba"]
+        }
+      ],
+      "divergent_points": []
+    },
+    {
+      "theme": "Robot learning and onboard autonomy",
+      "convergent_points": [
+        {
+          "claim": "Two projects with CMU co-authors aim to reduce what a robot must compute during operation: a small memory model trained with help from large vision-language models (about 92% success on a cube task), and a compact free-space map for drones on a low-power chip (95% of 160 tests in simulated twins). Both figures are the authors' own, and the drone figure is not a measure of real-world flight.",
+          "supporting_item_ids": ["csail-workspace-models-robot-memory", "cmu-omnicone-panoramic-drone-flight-2612-33360"]
+        },
+        {
+          "claim": "Single source: a preprint led mainly by Persim Labs, with one CMU co-author, alternates policy training in simulation with re-fitting the simulator to real-robot data, and reports large drops in piano note errors. The authors say the attribution of gains is observational, not a controlled ablation.",
+          "supporting_item_ids": ["cmu-recursive-sim-to-real-2612-46234"]
+        }
+      ],
+      "divergent_points": []
+    },
+    {
+      "theme": "How AI systems are evaluated, and by whom",
+      "convergent_points": [
+        {
+          "claim": "Two academic items address evaluation from different angles: Stanford scholars report more than 1,500 documents with terms that prohibit or limit benchmarking, across many industries and not only AI, and the University of Tokyo announced a programme to build a generative AI risk assessment framework. They share a topic but do not refer to each other. Both are pre-window.",
+          "supporting_item_ids": ["hai-benchmark-gag-clauses", "utokyo-riken-genai-risk-assessment-program"]
+        },
+        {
+          "claim": "Several company performance claims this week rest on internal or self-reported tests with no independent check found: OpenAI's 50.9% against 46.8% for a named competitor model on 56 banking tasks, Microsoft's security and price-performance figures, and Google DeepMind's account of Gemini coding improvements. The Stanford work is not about these specific tests.",
+          "supporting_item_ids": ["openai-chatgpt-financial-services-astra", "microsoft-mai-cyber-2-flash-mdash-2026-12-31", "microsoft-mai-2026-year-in-review", "gdm-qa-melvin-johnson-post-training"]
+        }
+      ],
+      "divergent_points": []
+    },
+    {
+      "theme": "Coding agents and the role of human engineers",
+      "convergent_points": [
+        {
+          "claim": "Two independent developers' blogs argue for keeping experienced people involved. Goedecke argues that human-model teams beat either alone and that companies should keep hiring engineers; Willison, linking to Ronacher's year-end essay, says people who have opted out are the ones whose experience is most needed. Both are opinion, and Ronacher's own essay was not read.",
+          "supporting_item_ids": ["wildcard-goedecke-keep-hiring-engineers", "wildcard-ronacher-endings-and-beginnings"]
+        },
+        {
+          "claim": "Google DeepMind and Sakana AI both show continuing work on coding agents. Google DeepMind's Melvin Johnson says Gemini had real gaps in agentic coding and describes rebuilding its data and post-training; Sakana's repository shows commits adding ACP support. The Sakana item is development activity, not an announcement. Neither addresses whether engineers should be replaced, so they do not answer the developers' opinions above.",
+          "supporting_item_ids": ["gdm-qa-melvin-johnson-post-training", "sakana-code-acp-development"]
+        }
+      ],
+      "divergent_points": []
+    },
+    {
+      "theme": "Miscellaneous developments",
+      "convergent_points": [
+        {
+          "claim": "Unrelated single item: Epoch AI estimates that Nvidia's AI chips used about 6-9% of world EUV lithography capacity in 2026, up from about 1% in 2023, and projects about 6-11% in the first half of 2027. These are modelled estimates and forecasts, not reported figures.",
+          "supporting_item_ids": ["epoch-nvidia-euv-capacity-share"]
+        },
+        {
+          "claim": "Unrelated single item: a preprint with reported Turing Institute affiliation simulates misleading supplier reports in multi-agent supply networks and finds that optimistic and conservative reporting caused the largest service losses. The affiliation and date need checking.",
+          "supporting_item_ids": ["turing-misleading-suppliers-multi-agent-preprint"]
+        },
+        {
+          "claim": "Unrelated single item: the CLEF project page reports that its EEG model did better than five other EEG foundation models on 227 of 234 clinical tasks. It is a research result, not a validated clinical tool, and cannot yet explain which parts of a recording drove a prediction.",
+          "supporting_item_ids": ["csail-clef-eeg-foundation-model"]
+        },
+        {
+          "claim": "Unrelated single item: a preprint from the University of Tokyo and the RIKEN Center for Brain Science reports that Cross-Centaur predicts a person's choices across psychological tasks better than off-the-shelf LLMs and the earlier Centaur model, with smaller gains when the target task itself was held out.",
+          "supporting_item_ids": ["utokyo-riken-cross-centaur-decision-model"]
+        },
+        {
+          "claim": "Unrelated single item: a University of Tokyo symposium on December 20 listed the results of a 300-student educational AI experiment run with Google. No published results were found, so no finding can be stated.",
+          "supporting_item_ids": ["utokyo-riken-genee-education-ai-symposium"]
+        },
+        {
+          "claim": "OpenAI product and company updates, all dated December 22-23 and seen through search results only: sound generation in ChatGPT Work and Codex, retirement of GPT-5.6 Sol and Terra for eligible paid users, a preview of editable animation with GPT-Ada, and a planned Toronto office.",
+          "supporting_item_ids": ["openai-chatgpt-codex-sound-generation", "openai-gpt-5-6-sol-terra-retirement", "openai-animating-worlds", "openai-canada-office-toronto"]
+        },
+        {
+          "claim": "Sakana AI company updates: fixed Fugu pricing by input context length from January 5, 2027 (rates to be checked against the official pricing page), and a recruiting-style interview with a defense-team engineer, who describes choosing a non-AI method when appropriate as part of the role.",
+          "supporting_item_ids": ["sakana-fugu-pricing-change-jan5", "sakana-defense-are-interview"]
+        },
+        {
+          "claim": "Unrelated single item, playful in tone: Simon Willison reports using OpenAI's Skydive voice feature to model and 3D-print a simple object. This is a personal anecdote, not a reliability test.",
+          "supporting_item_ids": ["wildcard-willison-skydive-voice-3d-printing"]
+        }
+      ],
+      "divergent_points": []
+    }
+  ]
+}
